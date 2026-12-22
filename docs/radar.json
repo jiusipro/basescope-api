@@ -1,0 +1,333 @@
+{
+  "generated_at": "2026-12-22 15:16 UTC",
+  "count": 25,
+  "items": [
+    {
+      "repo": "Ikalus1988/MisakaNet",
+      "number": 6900,
+      "title": "[Bounty] `pdf powershell project way` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6900",
+      "comments": 2,
+      "labels": [
+        "bounty"
+      ],
+      "updated_at": "2026-12-22T15:15:21Z"
+    },
+    {
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1494,
+      "title": "[radar] SN open bounty 2026-12-22T15:00",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1494",
+      "comments": 0,
+      "labels": [
+        "radar",
+        "sn",
+        "bounty"
+      ],
+      "updated_at": "2026-12-22T15:08:30Z"
+    },
+    {
+      "repo": "XHToken/spark-ace-harness",
+      "number": 7,
+      "title": "HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑战赛",
+      "url": "https://github.com/XHToken/spark-ace-harness/issues/7",
+      "comments": 25,
+      "labels": [
+        "good first issue",
+        "help wanted",
+        "area/community",
+        "bounty",
+        "effort/unknown",
+        "HER Hack-Astron",
+        "priority/p2",
+        "reward",
+        "risk/unknown",
+        "triage/core"
+      ],
+      "updated_at": "2026-12-22T14:23:11Z"
+    },
+    {
+      "repo": "chatmcp/mcpso",
+      "number": 1,
+      "title": "Submit Your MCP Servers here",
+      "url": "https://github.com/chatmcp/mcpso/issues/1",
+      "comments": 1943,
+      "labels": [],
+      "updated_at": "2026-12-22T14:04:05Z"
+    },
+    {
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1493,
+      "title": "[radar] SN open bounty 2026-12-22T13:51",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1493",
+      "comments": 0,
+      "labels": [
+        "radar",
+        "sn",
+        "bounty"
+      ],
+      "updated_at": "2026-12-22T14:03:26Z"
+    },
+    {
+      "repo": "siccfo/sic-escrow",
+      "number": 111,
+      "title": "Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent framework",
+      "url": "https://github.com/siccfo/sic-escrow/issues/111",
+      "comments": 93,
+      "labels": [
+        "bounty"
+      ],
+      "updated_at": "2026-12-22T13:53:35Z"
+    },
+    {
+      "repo": "arakoodev/EdgeChains",
+      "number": 290,
+      "title": "BOUNTY: integrate AWS Comprehend as a utility to redact data",
+      "url": "https://github.com/arakoodev/EdgeChains/issues/290",
+      "comments": 145,
+      "labels": [
+        "💎 Bounty",
+        "$50"
+      ],
+      "updated_at": "2026-12-22T13:47:11Z"
+    },
+    {
+      "repo": "ilhamraduanbis-source/toyol-digital",
+      "number": 5,
+      "title": "🔐 Toyol Pocket — Tindakan pemilik sebelum bayaran sebenar",
+      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/5",
+      "comments": 6,
+      "labels": [],
+      "updated_at": "2026-12-22T11:18:33Z"
+    },
+    {
+      "repo": "hanzoai/engine",
+      "number": 69,
+      "title": "Confidential GPU inference and remote attestation client",
+      "url": "https://github.com/hanzoai/engine/issues/69",
+      "comments": 4,
+      "labels": [
+        "help wanted",
+        "bounty",
+        "p1",
+        "research",
+        "decentralized",
+        "proof-of-ai",
+        "hip-1350",
+        "triaged"
+      ],
+      "updated_at": "2026-12-22T11:12:07Z"
+    },
+    {
+      "repo": "liquid-labs/policy-vendors-google",
+      "number": 2,
+      "title": "Create Google Workspace user management documentation",
+      "url": "https://github.com/liquid-labs/policy-vendors-google/issues/2",
+      "comments": 12,
+      "labels": [
+        "enhancement",
+        "bounty",
+        "skill / technical writing",
+        "skill / google workspace"
+      ],
+      "updated_at": "2026-12-22T10:22:15Z"
+    },
+    {
+      "repo": "hanzoai/engine",
+      "number": 65,
+      "title": "Deterministic AI execution profiles",
+      "url": "https://github.com/hanzoai/engine/issues/65",
+      "comments": 6,
+      "labels": [
+        "help wanted",
+        "bounty",
+        "p0",
+        "research",
+        "decentralized",
+        "proof-of-ai",
+        "hip-1350",
+        "triaged"
+      ],
+      "updated_at": "2026-12-22T10:13:11Z"
+    },
+    {
+      "repo": "hanzoai/research",
+      "number": 7,
+      "title": "Community bounty: Continual learning and test-time adaptation evaluation",
+      "url": "https://github.com/hanzoai/research/issues/7",
+      "comments": 16,
+      "labels": [
+        "help wanted",
+        "bounty",
+        "triaged"
+      ],
+      "updated_at": "2026-12-22T10:02:51Z"
+    },
+    {
+      "repo": "hanzoai/vfs",
+      "number": 13,
+      "title": "FUSE writeback cache and the write acknowledgement contract",
+      "url": "https://github.com/hanzoai/vfs/issues/13",
+      "comments": 3,
+      "labels": [
+        "help wanted",
+        "p0",
+        "perf",
+        "research",
+        "bounty",
+        "hip-1342",
+        "triaged"
+      ],
+      "updated_at": "2026-12-22T09:58:48Z"
+    },
+    {
+      "repo": "hanzoai/vfs",
+      "number": 38,
+      "title": "Decentralized model distribution and provenance",
+      "url": "https://github.com/hanzoai/vfs/issues/38",
+      "comments": 4,
+      "labels": [
+        "help wanted",
+        "p0",
+        "research",
+        "bounty",
+        "decentralized",
+        "storage",
+        "hip-1350",
+        "triaged"
+      ],
+      "updated_at": "2026-12-22T09:58:47Z"
+    },
+    {
+      "repo": "ilhamraduanbis-source/toyol-digital",
+      "number": 1,
+      "title": "🧟 Toyol Radar — calon ganjaran untuk disahkan",
+      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/1",
+      "comments": 2,
+      "labels": [],
+      "updated_at": "2026-12-22T09:20:22Z"
+    },
+    {
+      "repo": "liubaining-louis/louis-os",
+      "number": 141,
+      "title": "Autonomous tested patch submission, capability recovery and maintainer loop",
+      "url": "https://github.com/liubaining-louis/louis-os/issues/141",
+      "comments": 660,
+      "labels": [],
+      "updated_at": "2026-12-22T09:16:25Z"
+    },
+    {
+      "repo": "OphirPay/OphirPay",
+      "number": 1895,
+      "title": "feat(ui): add search and memo filter in ScheduledPaymentsList",
+      "url": "https://github.com/OphirPay/OphirPay/issues/1895",
+      "comments": 11,
+      "labels": [
+        "good first issue",
+        "frontend",
+        "bounty",
+        "difficulty: easy"
+      ],
+      "updated_at": "2026-12-22T09:07:15Z"
+    },
+    {
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1492,
+      "title": "[radar] SN open bounty 2026-12-22T08:44",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1492",
+      "comments": 0,
+      "labels": [
+        "radar",
+        "sn",
+        "bounty"
+      ],
+      "updated_at": "2026-12-22T09:00:08Z"
+    },
+    {
+      "repo": "aLexzzz430/Cognitive-OS",
+      "number": 5,
+      "title": "[ Bounty $3k ] [ Research ] Collect and compare AI-generated AGI architecture proposals",
+      "url": "https://github.com/aLexzzz430/Cognitive-OS/issues/5",
+      "comments": 115,
+      "labels": [
+        "reward",
+        "bounty",
+        "research"
+      ],
+      "updated_at": "2026-12-22T08:58:17Z"
+    },
+    {
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1491,
+      "title": "[radar] SN open bounty 2026-12-22T07:04",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1491",
+      "comments": 0,
+      "labels": [
+        "radar",
+        "sn",
+        "bounty"
+      ],
+      "updated_at": "2026-12-22T07:15:32Z"
+    },
+    {
+      "repo": "hanoi96international-gif/Test",
+      "number": 1,
+      "title": "🎯 Bounty-Radar",
+      "url": "https://github.com/hanoi96international-gif/Test/issues/1",
+      "comments": 75,
+      "labels": [
+        "bounty-radar"
+      ],
+      "updated_at": "2026-12-22T06:50:28Z"
+    },
+    {
+      "repo": "javelin-anticheat/py-workedtask",
+      "number": 4,
+      "title": "[Feature] Add Integrity Verification (Hash of Executable/Script)",
+      "url": "https://github.com/javelin-anticheat/py-workedtask/issues/4",
+      "comments": 57,
+      "labels": [
+        "💎 Bounty",
+        "$100"
+      ],
+      "updated_at": "2026-12-22T04:38:20Z"
+    },
+    {
+      "repo": "LBD-Literature-Based-Discovery/conjecture-lab",
+      "number": 7,
+      "title": "[Bounty · 1.0× First Claim] Audit #219: Nitroplast organelle importing algal rRNA methyltransferase (META-04, CPU)",
+      "url": "https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/7",
+      "comments": 1,
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "micro-task",
+        "cpu-only"
+      ],
+      "updated_at": "2026-12-22T03:04:17Z"
+    },
+    {
+      "repo": "LBD-Literature-Based-Discovery/conjecture-lab",
+      "number": 6,
+      "title": "[Bounty · 1.0× First Claim] Audit #252: Pangolins & jerboas independently losing PD-1 immune checkpoint (META-10, CPU)",
+      "url": "https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/6",
+      "comments": 1,
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "micro-task",
+        "cpu-only"
+      ],
+      "updated_at": "2026-12-22T03:04:16Z"
+    },
+    {
+      "repo": "p1ngtoohigh/Jarvus-Pub",
+      "number": 1,
+      "title": "[HYDRA] Paid work lead watch",
+      "url": "https://github.com/p1ngtoohigh/Jarvus-Pub/issues/1",
+      "comments": 269,
+      "labels": [],
+      "updated_at": "2026-12-22T01:46:23Z"
+    }
+  ]
+}

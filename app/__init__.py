@@ -1,0 +1,1 @@
+"""BaseScope API package."""

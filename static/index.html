@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BaseScope API — URL to Clean Markdown | Pay with Base USDC</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --card: #121826;
+      --border: #243047;
+      --text: #e6edf7;
+      --muted: #93a4bd;
+      --accent: #3b82f6;
+      --accent-hover: #2563eb;
+      --green: #10b981;
+      --warn: #f59e0b;
+      --err: #ef4444;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container { max-width: 980px; margin: 0 auto; padding: 36px 20px 64px; }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(59,130,246,0.15);
+      color: #60a5fa;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.4px;
+    }
+    h1 { font-size: 36px; margin: 12px 0 10px; letter-spacing: -0.5px; }
+    .subtitle { color: var(--muted); font-size: 17px; max-width: 700px; margin-bottom: 28px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 18px; margin-bottom: 28px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+    }
+    .price { font-size: 30px; font-weight: 700; margin: 8px 0; }
+    .price span { font-size: 14px; color: var(--muted); font-weight: 400; }
+    button {
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      border-radius: 9px;
+      padding: 11px 16px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+    button:hover { background: var(--accent-hover); }
+    button.secondary { background: #1e293b; border: 1px solid var(--border); }
+    button.secondary:hover { background: #293548; }
+    input, select {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #0d1320;
+      color: var(--text);
+      font-size: 14px;
+      margin-top: 6px;
+      margin-bottom: 12px;
+    }
+    code, pre {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      background: #090d16;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    code { padding: 2px 6px; font-size: 13px; }
+    pre { padding: 14px; overflow-x: auto; font-size: 13px; color: #cbd5e1; }
+    .status {
+      margin-top: 12px;
+      padding: 10px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      display: none;
+      word-break: break-all;
+    }
+    .status.ok { display: block; background: rgba(16,185,129,0.14); border: 1px solid rgba(16,185,129,0.4); color: #6ee7b7; }
+    .status.err { display: block; background: rgba(239,68,68,0.14); border: 1px solid rgba(239,68,68,0.4); color: #fca5a5; }
+    .status.info { display: block; background: rgba(59,130,246,0.14); border: 1px solid rgba(59,130,246,0.4); color: #93c5fd; }
+    .mono-box { font-size: 12px; color: var(--muted); word-break: break-all; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <span class="badge">BASE MAINNET • NATIVE USDC • INSTANT API KEY</span>
+    <h1>BaseScope Web-to-Markdown API</h1>
+    <p class="subtitle">
+      Turn any public web page into clean LLM-ready Markdown, OpenGraph metadata, and structured links.
+      No credit card, no account sign-up — pay with <strong>USDC on Base</strong> and get your API key in seconds.
+    </p>
+
+    <div class="grid">
+      <div class="card">
+        <div class="badge">STARTER PACK</div>
+        <div class="price">5 USDC <span>/ 1,000 requests</span></div>
+        <p style="color: var(--muted); font-size: 14px;">Credits never expire. Ideal for solo AI agents &amp; scripts.</p>
+        <button onclick="payWithMetaMask('starter')">Pay 5 USDC with MetaMask</button>
+      </div>
+      <div class="card">
+        <div class="badge">PRO PACK</div>
+        <div class="price">19 USDC <span>/ 10,000 requests</span></div>
+        <p style="color: var(--muted); font-size: 14px;">Best value for RAG pipelines &amp; automated scrapers.</p>
+        <button onclick="payWithMetaMask('pro')">Pay 19 USDC with MetaMask</button>
+      </div>
+    </div>
+
+    <div class="card" style="margin-bottom: 24px;">
+      <h3 style="margin-top: 0;">Manual TxHash Verification (or Auto-Verified Above)</h3>
+      <p style="color: var(--muted); font-size: 14px; margin-top: 0;">
+        Send <strong>5 USDC</strong> or <strong>19 USDC</strong> on <strong>Base Mainnet (Chain ID 8453)</strong> to:
+      </p>
+      <div class="mono-box">
+        Merchant Address: <code id="merchantAddr">0xb77749a2795460F668773E06B726c66b860c5390</code><br />
+        Native USDC Contract: <code>0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913</code>
+      </div>
+      <div style="margin-top: 14px;">
+        <label style="font-size: 13px; color: var(--muted);">Tier</label>
+        <select id="tierSelect">
+          <option value="starter">Starter Pack — 5 USDC (1,000 credits)</option>
+          <option value="pro">Pro Pack — 19 USDC (10,000 credits)</option>
+        </select>
+        <label style="font-size: 13px; color: var(--muted);">Base Transaction Hash (0x...)</label>
+        <input id="txInput" placeholder="0x..." />
+        <button class="secondary" onclick="verifyTx()">Verify On-Chain &amp; Issue API Key</button>
+      </div>
+      <div id="payStatus" class="status"></div>
+    </div>
+
+    <div class="card">
+      <h3 style="margin-top: 0;">Quick API Usage</h3>
+      <pre>curl -X POST http://localhost:8787/api/extract \
+  -H "Authorization: Bearer YOUR_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"url": "https://example.com"}'</pre>
+    </div>
+  </div>
+
+  <script>
+    const BASE_CHAIN_ID_HEX = "0x2105";
+    const USDC_CONTRACT = "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913";
+    const MERCHANT = "0xb77749a2795460F668773E06B726c66b860c5390";
+    const TIER_RAW = { starter: 5_000_000n, pro: 19_000_000n };
+
+    function showStatus(msg, cls) {
+      const el = document.getElementById("payStatus");
+      el.className = "status " + cls;
+      el.innerHTML = msg;
+    }
+
+    function encodeErc20Transfer(to, amountBigInt) {
+      // transfer(address,uint256) selector = 0xa9059cbb
+      const addrPadded = to.toLowerCase().replace(/^0x/, "").padStart(64, "0");
+      const amtPadded = amountBigInt.toString(16).padStart(64, "0");
+      return "0xa9059cbb" + addrPadded + amtPadded;
+    }
+
+    async function ensureBaseNetwork() {
+      try {
+        await window.ethereum.request({
+          method: "wallet_switchEthereumChain",
+          params: [{ chainId: BASE_CHAIN_ID_HEX }],
+        });
+      } catch (err) {
+        if (err.code === 4902) {
+          await window.ethereum.request({
+            method: "wallet_addEthereumChain",
+            params: [{
+              chainId: BASE_CHAIN_ID_HEX,
+              chainName: "Base",
+              nativeCurrency: { name: "Ether", symbol: "ETH", decimals: 18 },
+              rpcUrls: ["https://mainnet.base.org"],
+              blockExplorerUrls: ["https://basescan.org"],
+            }],
+          });
+        } else {
+          throw err;
+        }
+      }
+    }
+
+    async function payWithMetaMask(tier) {
+      if (!window.ethereum) {
+        showStatus("MetaMask not detected. Transfer USDC manually on Base and paste TxHash below.", "err");
+        return;
+      }
+      document.getElementById("tierSelect").value = tier;
+      try {
+        showStatus("Connecting MetaMask & switching to Base Mainnet...", "info");
+        const accounts = await window.ethereum.request({ method: "eth_requestAccounts" });
+        await ensureBaseNetwork();
+        const data = encodeErc20Transfer(MERCHANT, TIER_RAW[tier]);
+        const txHash = await window.ethereum.request({
+          method: "eth_sendTransaction",
+          params: [{
+            from: accounts[0],
+            to: USDC_CONTRACT,
+            data,
+          }],
+        });
+        document.getElementById("txInput").value = txHash;
+        showStatus(`Transaction sent: <code>${txHash}</code>. Waiting 4s for Base confirmation...`, "info");
+        setTimeout(() => verifyTx(txHash, tier), 4000);
+      } catch (err) {
+        showStatus("Payment cancelled or failed: " + (err.message || err), "err");
+      }
+    }
+
+    async function verifyTx(overrideHash, overrideTier) {
+      const tx_hash = (overrideHash || document.getElementById("txInput").value).trim();
+      const tier = overrideTier || document.getElementById("tierSelect").value;
+      if (!tx_hash) {
+        showStatus("Please enter a transaction hash.", "err");
+        return;
+      }
+      showStatus("Verifying Base Mainnet receipt...", "info");
+      try {
+        const res = await fetch("/api/verify-payment", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ tx_hash, tier }),
+        });
+        const json = await res.json();
+        if (!res.ok) {
+          showStatus("Verification failed: " + (json.error || res.status), "err");
+          return;
+        }
+        showStatus(
+          `<strong>Payment Verified!</strong><br/>` +
+          `API Key: <code>${json.api_key}</code><br/>` +
+          `Credits: <strong>${json.credits}</strong> | Paid: ${json.amount_usdc} USDC`,
+          "ok"
+        );
+      } catch (err) {
+        showStatus("Network error: " + err.message, "err");
+      }
+    }
+  </script>
+</body>
+</html>

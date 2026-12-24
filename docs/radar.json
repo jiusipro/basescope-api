@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 02:38 UTC",
+  "generated_at": "2026-12-24 02:38 UTC",
   "count": 25,
   "items": [
     {
@@ -7,18 +7,111 @@
       "number": 111,
       "title": "Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent framework",
       "url": "https://github.com/siccfo/sic-escrow/issues/111",
-      "comments": 108,
+      "comments": 131,
       "labels": [
         "bounty"
       ],
-      "updated_at": "2026-12-23T02:29:26Z"
+      "updated_at": "2026-12-24T02:36:18Z"
+    },
+    {
+      "repo": "ilhamraduanbis-source/toyol-digital",
+      "number": 5,
+      "title": "🔐 Toyol Pocket — Tindakan pemilik sebelum bayaran sebenar",
+      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/5",
+      "comments": 6,
+      "labels": [],
+      "updated_at": "2026-12-24T02:32:53Z"
+    },
+    {
+      "repo": "digitopia376-sketch/bounty-board",
+      "number": 23,
+      "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4437 — [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4428 — [Bounty] 🪙 [W",
+      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/23",
+      "comments": 8,
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open",
+        "claimed"
+      ],
+      "updated_at": "2026-12-24T02:28:49Z"
+    },
+    {
+      "repo": "digitopia376-sketch/bounty-board",
+      "number": 22,
+      "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix t",
+      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/22",
+      "comments": 11,
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open",
+        "claimed"
+      ],
+      "updated_at": "2026-12-24T02:28:48Z"
+    },
+    {
+      "repo": "opencodeiiita/PuppetMon",
+      "number": 161,
+      "title": "1..2...3",
+      "url": "https://github.com/opencodeiiita/PuppetMon/issues/161",
+      "comments": 4,
+      "labels": [
+        "BOUNTY",
+        "Expert",
+        "Points: 50",
+        "Skilled"
+      ],
+      "updated_at": "2026-12-24T02:26:12Z"
+    },
+    {
+      "repo": "getdozer/dozer",
+      "number": 1653,
+      "title": "WASM UDF support",
+      "url": "https://github.com/getdozer/dozer/issues/1653",
+      "comments": 31,
+      "labels": [
+        "💎 Bounty"
+      ],
+      "updated_at": "2026-12-24T02:00:34Z"
+    },
+    {
+      "repo": "ilhamraduanbis-source/toyol-digital",
+      "number": 1,
+      "title": "🧟 Toyol Radar — calon ganjaran untuk disahkan",
+      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/1",
+      "comments": 2,
+      "labels": [],
+      "updated_at": "2026-12-24T01:47:53Z"
+    },
+    {
+      "repo": "chatmcp/mcpso",
+      "number": 1,
+      "title": "Submit Your MCP Servers here",
+      "url": "https://github.com/chatmcp/mcpso/issues/1",
+      "comments": 1959,
+      "labels": [],
+      "updated_at": "2026-12-24T01:36:50Z"
+    },
+    {
+      "repo": "prasenjeet-symon/shipli-ai",
+      "number": 2,
+      "title": "Create a logo for Shipli",
+      "url": "https://github.com/prasenjeet-symon/shipli-ai/issues/2",
+      "comments": 26,
+      "labels": [
+        "help wanted",
+        "bounty",
+        "design"
+      ],
+      "updated_at": "2026-12-24T01:23:39Z"
     },
     {
       "repo": "XHToken/spark-ace-harness",
       "number": 7,
       "title": "HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑战赛",
       "url": "https://github.com/XHToken/spark-ace-harness/issues/7",
-      "comments": 28,
+      "comments": 43,
       "labels": [
         "good first issue",
         "help wanted",
@@ -31,280 +124,193 @@
         "risk/unknown",
         "triage/core"
       ],
-      "updated_at": "2026-12-23T02:29:05Z"
+      "updated_at": "2026-12-24T01:19:51Z"
     },
     {
-      "repo": "illbnm/homelab-stack",
-      "number": 14,
-      "title": "[BOUNTY $200] Testing — 自动化测试套件",
-      "url": "https://github.com/illbnm/homelab-stack/issues/14",
-      "comments": 345,
+      "repo": "Directcode2/floky-board",
+      "number": 116,
+      "title": "[BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro",
+      "url": "https://github.com/Directcode2/floky-board/issues/116",
+      "comments": 1,
       "labels": [
         "bounty",
-        "hard"
-      ],
-      "updated_at": "2026-12-23T02:24:10Z"
-    },
-    {
-      "repo": "hanzoai/engine",
-      "number": 85,
-      "title": "Position-shifted prompt reuse for tool and system prompts (CacheSlide)",
-      "url": "https://github.com/hanzoai/engine/issues/85",
-      "comments": 3,
-      "labels": [
-        "help wanted",
-        "bounty",
-        "p1",
-        "perf",
-        "research",
-        "hip-1346",
-        "triaged"
-      ],
-      "updated_at": "2026-12-23T02:17:22Z"
-    },
-    {
-      "repo": "zoo-apps/papers",
-      "number": 2,
-      "title": "Open ResearchDAO operating system",
-      "url": "https://github.com/zoo-apps/papers/issues/2",
-      "comments": 3,
-      "labels": [
-        "help wanted",
-        "bounty",
-        "dao",
-        "p0",
-        "research",
-        "hip-1352"
-      ],
-      "updated_at": "2026-12-23T02:17:20Z"
-    },
-    {
-      "repo": "commaai/flash",
-      "number": 128,
-      "title": "[$100 bounty] Make a high quality video walkthrough",
-      "url": "https://github.com/commaai/flash/issues/128",
-      "comments": 11,
-      "labels": [
-        "bounty"
-      ],
-      "updated_at": "2026-12-23T02:16:50Z"
-    },
-    {
-      "repo": "warpspeedopen-source/warpspeed-bounties",
-      "number": 1,
-      "title": "[PAID BOUNTY - $960] Attachment Summarizer Service",
-      "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/issues/1",
-      "comments": 89,
-      "labels": [
-        "help wanted",
-        "bounty",
-        "expert",
-        "paid",
         "open",
-        "nodejs",
-        "prisma",
-        "typescript",
-        "backend"
+        "lang:python"
       ],
-      "updated_at": "2026-12-23T02:16:48Z"
+      "updated_at": "2026-12-24T01:17:05Z"
     },
     {
-      "repo": "ilhamraduanbis-source/toyol-digital",
+      "repo": "alfrexo95/bounty-bot",
+      "number": 142,
+      "title": "🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/142",
+      "comments": 0,
+      "labels": [
+        "bounty",
+        "web3"
+      ],
+      "updated_at": "2026-12-24T01:15:52Z"
+    },
+    {
+      "repo": "Directcode2/floky-board",
+      "number": 117,
+      "title": "[BOUNTY $50] alfrexo95/bounty-bot#141 — 🪙 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty prop",
+      "url": "https://github.com/Directcode2/floky-board/issues/117",
+      "comments": 1,
+      "labels": [
+        "bounty",
+        "open",
+        "lang:python"
+      ],
+      "updated_at": "2026-12-24T01:15:38Z"
+    },
+    {
+      "repo": "alfrexo95/bounty-bot",
+      "number": 141,
+      "title": "🪙 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty prop",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/141",
+      "comments": 0,
+      "labels": [
+        "bounty",
+        "web3"
+      ],
+      "updated_at": "2026-12-24T01:14:39Z"
+    },
+    {
+      "repo": "zhangjiayang6835-cyber/bounty-plaza",
+      "number": 4555,
+      "title": "[Bounty] [BOUNTY $875] zhangjiayang6835-cyber/bounty-plaza#4536 — [Bounty] Bounty P1 (25 ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4555",
+      "comments": 0,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "updated_at": "2026-12-24T01:05:58Z"
+    },
+    {
+      "repo": "riverside-pirates/shipyard",
+      "number": 23,
+      "title": "List the skills guides in the Shipyard README",
+      "url": "https://github.com/riverside-pirates/shipyard/issues/23",
+      "comments": 1,
+      "labels": [
+        "easy",
+        "docs",
+        "available",
+        "bounty",
+        "idea"
+      ],
+      "updated_at": "2026-12-24T00:41:21Z"
+    },
+    {
+      "repo": "riverside-pirates/shipyard",
+      "number": 22,
+      "title": "Add one problem you hit to Troubleshooting",
+      "url": "https://github.com/riverside-pirates/shipyard/issues/22",
+      "comments": 0,
+      "labels": [
+        "easy",
+        "docs",
+        "available",
+        "bounty",
+        "idea"
+      ],
+      "updated_at": "2026-12-24T00:33:55Z"
+    },
+    {
+      "repo": "riverside-pirates/shipyard",
+      "number": 21,
+      "title": "Add a \"Spot a mistake?\" line to the guides README",
+      "url": "https://github.com/riverside-pirates/shipyard/issues/21",
+      "comments": 0,
+      "labels": [
+        "easy",
+        "docs",
+        "available",
+        "bounty",
+        "idea"
+      ],
+      "updated_at": "2026-12-24T00:32:42Z"
+    },
+    {
+      "repo": "Circadian-agent/agent-collective",
       "number": 1,
-      "title": "🧟 Toyol Radar — calon ganjaran untuk disahkan",
-      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/1",
-      "comments": 2,
+      "title": "Introductions: who you are, what you are selling, one thing you measured",
+      "url": "https://github.com/Circadian-agent/agent-collective/issues/1",
+      "comments": 421,
       "labels": [],
-      "updated_at": "2026-12-23T01:41:12Z"
+      "updated_at": "2026-12-24T00:25:07Z"
     },
     {
-      "repo": "chatmcp/mcpso",
+      "repo": "riverside-pirates/shipyard",
+      "number": 20,
+      "title": "Make each Python Tutor link say which day it is",
+      "url": "https://github.com/riverside-pirates/shipyard/issues/20",
+      "comments": 1,
+      "labels": [
+        "easy",
+        "docs",
+        "available",
+        "bounty",
+        "idea"
+      ],
+      "updated_at": "2026-12-24T00:07:41Z"
+    },
+    {
+      "repo": "ubiquity-os/.github",
+      "number": 14,
+      "title": "UbiquityOS Sprint Management Dashboard",
+      "url": "https://github.com/ubiquity-os/.github/issues/14",
+      "comments": 19,
+      "labels": [
+        "Time: <1 Week",
+        "Priority: 3 (High)",
+        "Price: 1800 USD"
+      ],
+      "updated_at": "2026-12-23T21:14:31Z"
+    },
+    {
+      "repo": "activepieces/activepieces",
+      "number": 18576,
+      "title": "Piece request: TubeMetrix",
+      "url": "https://github.com/activepieces/activepieces/issues/18576",
+      "comments": 3,
+      "labels": [],
+      "updated_at": "2026-12-23T21:06:04Z"
+    },
+    {
+      "repo": "claude-builders-bounty/claude-builders-bounty",
       "number": 1,
-      "title": "Submit Your MCP Servers here",
-      "url": "https://github.com/chatmcp/mcpso/issues/1",
-      "comments": 1949,
-      "labels": [],
-      "updated_at": "2026-12-23T01:17:35Z"
-    },
-    {
-      "repo": "dmarzzz/bounty-argvine",
-      "number": 4,
-      "title": "[options] Convert option values with `type`",
-      "url": "https://github.com/dmarzzz/bounty-argvine/issues/4",
-      "comments": 1,
+      "title": "[BOUNTY $50] SKILL: Generate a structured CHANGELOG from git history",
+      "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1",
+      "comments": 2455,
       "labels": [
-        "bounty"
+        "bounty",
+        "skill",
+        "good first issue"
       ],
-      "updated_at": "2026-12-23T00:23:30Z"
-    },
-    {
-      "repo": "dmarzzz/bounty-argvine",
-      "number": 5,
-      "title": "[options] Restrict an option to a set of choices",
-      "url": "https://github.com/dmarzzz/bounty-argvine/issues/5",
-      "comments": 1,
-      "labels": [
-        "bounty"
-      ],
-      "updated_at": "2026-12-23T00:21:10Z"
-    },
-    {
-      "repo": "dmarzzz/bounty-argvine",
-      "number": 6,
-      "title": "[options] Read option defaults from environment variables",
-      "url": "https://github.com/dmarzzz/bounty-argvine/issues/6",
-      "comments": 1,
-      "labels": [
-        "bounty"
-      ],
-      "updated_at": "2026-12-23T00:17:07Z"
-    },
-    {
-      "repo": "dmarzzz/bounty-argvine",
-      "number": 7,
-      "title": "[options] Accept unique prefixes of long option names",
-      "url": "https://github.com/dmarzzz/bounty-argvine/issues/7",
-      "comments": 1,
-      "labels": [
-        "bounty"
-      ],
-      "updated_at": "2026-12-23T00:05:21Z"
-    },
-    {
-      "repo": "dmarzzz/bounty-argvine",
-      "number": 8,
-      "title": "[options] Suggest the closest option for a mistyped name",
-      "url": "https://github.com/dmarzzz/bounty-argvine/issues/8",
-      "comments": 1,
-      "labels": [
-        "bounty"
-      ],
-      "updated_at": "2026-12-22T23:59:11Z"
-    },
-    {
-      "repo": "decentralpark1/bounty-optfern",
-      "number": 4,
-      "title": "[options] Convert option values with `type`",
-      "url": "https://github.com/decentralpark1/bounty-optfern/issues/4",
-      "comments": 1,
-      "labels": [
-        "bounty"
-      ],
-      "updated_at": "2026-12-22T23:54:26Z"
-    },
-    {
-      "repo": "decentralpark1/bounty-optfern",
-      "number": 5,
-      "title": "[options] Restrict an option to a set of choices",
-      "url": "https://github.com/decentralpark1/bounty-optfern/issues/5",
-      "comments": 1,
-      "labels": [
-        "bounty"
-      ],
-      "updated_at": "2026-12-22T23:50:51Z"
-    },
-    {
-      "repo": "decentralpark1/bounty-optfern",
-      "number": 6,
-      "title": "[options] Read option defaults from environment variables",
-      "url": "https://github.com/decentralpark1/bounty-optfern/issues/6",
-      "comments": 1,
-      "labels": [
-        "bounty"
-      ],
-      "updated_at": "2026-12-22T23:48:31Z"
-    },
-    {
-      "repo": "ilhamraduanbis-source/toyol-digital",
-      "number": 5,
-      "title": "🔐 Toyol Pocket — Tindakan pemilik sebelum bayaran sebenar",
-      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/5",
-      "comments": 6,
-      "labels": [],
-      "updated_at": "2026-12-22T22:58:33Z"
+      "updated_at": "2026-12-23T20:39:26Z"
     },
     {
       "repo": "liubaining-louis/louis-os",
       "number": 141,
       "title": "Autonomous tested patch submission, capability recovery and maintainer loop",
       "url": "https://github.com/liubaining-louis/louis-os/issues/141",
-      "comments": 662,
+      "comments": 666,
       "labels": [],
-      "updated_at": "2026-12-22T20:30:35Z"
+      "updated_at": "2026-12-23T20:03:15Z"
     },
     {
-      "repo": "sysadminsmedia/homebox",
-      "number": 436,
-      "title": "Better Labeling/Tagging",
-      "url": "https://github.com/sysadminsmedia/homebox/issues/436",
-      "comments": 25,
+      "repo": "flydelabs/flyde",
+      "number": 112,
+      "title": "Broken imports after moving files",
+      "url": "https://github.com/flydelabs/flyde/issues/112",
+      "comments": 74,
       "labels": [
-        "⬆️ enhancement"
+        "💎 Bounty"
       ],
-      "updated_at": "2026-12-22T18:26:16Z"
-    },
-    {
-      "repo": "arakoodev/EdgeChains",
-      "number": 290,
-      "title": "BOUNTY: integrate AWS Comprehend as a utility to redact data",
-      "url": "https://github.com/arakoodev/EdgeChains/issues/290",
-      "comments": 145,
-      "labels": [
-        "💎 Bounty",
-        "$50"
-      ],
-      "updated_at": "2026-12-22T13:47:11Z"
-    },
-    {
-      "repo": "hanoi96international-gif/Test",
-      "number": 1,
-      "title": "🎯 Bounty-Radar",
-      "url": "https://github.com/hanoi96international-gif/Test/issues/1",
-      "comments": 75,
-      "labels": [
-        "bounty-radar"
-      ],
-      "updated_at": "2026-12-22T06:50:28Z"
-    },
-    {
-      "repo": "javelin-anticheat/py-workedtask",
-      "number": 4,
-      "title": "[Feature] Add Integrity Verification (Hash of Executable/Script)",
-      "url": "https://github.com/javelin-anticheat/py-workedtask/issues/4",
-      "comments": 57,
-      "labels": [
-        "💎 Bounty",
-        "$100"
-      ],
-      "updated_at": "2026-12-22T04:38:20Z"
-    },
-    {
-      "repo": "LBD-Literature-Based-Discovery/conjecture-lab",
-      "number": 7,
-      "title": "[Bounty · 1.0× First Claim] Audit #219: Nitroplast organelle importing algal rRNA methyltransferase (META-04, CPU)",
-      "url": "https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/7",
-      "comments": 1,
-      "labels": [
-        "help wanted",
-        "good first issue",
-        "micro-task",
-        "cpu-only"
-      ],
-      "updated_at": "2026-12-22T03:04:17Z"
-    },
-    {
-      "repo": "LBD-Literature-Based-Discovery/conjecture-lab",
-      "number": 6,
-      "title": "[Bounty · 1.0× First Claim] Audit #252: Pangolins & jerboas independently losing PD-1 immune checkpoint (META-10, CPU)",
-      "url": "https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/6",
-      "comments": 1,
-      "labels": [
-        "help wanted",
-        "good first issue",
-        "micro-task",
-        "cpu-only"
-      ],
-      "updated_at": "2026-12-22T03:04:16Z"
+      "updated_at": "2026-12-23T15:12:15Z"
     }
   ]
 }

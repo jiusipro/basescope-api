@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 02:38 UTC",
+  "generated_at": "2026-12-25 02:38 UTC",
   "count": 25,
   "items": [
     {
@@ -7,111 +7,18 @@
       "number": 111,
       "title": "Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent framework",
       "url": "https://github.com/siccfo/sic-escrow/issues/111",
-      "comments": 131,
+      "comments": 149,
       "labels": [
         "bounty"
       ],
-      "updated_at": "2026-12-24T02:36:18Z"
-    },
-    {
-      "repo": "ilhamraduanbis-source/toyol-digital",
-      "number": 5,
-      "title": "🔐 Toyol Pocket — Tindakan pemilik sebelum bayaran sebenar",
-      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/5",
-      "comments": 6,
-      "labels": [],
-      "updated_at": "2026-12-24T02:32:53Z"
-    },
-    {
-      "repo": "digitopia376-sketch/bounty-board",
-      "number": 23,
-      "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4437 — [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4428 — [Bounty] 🪙 [W",
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/23",
-      "comments": 8,
-      "labels": [
-        "bounty",
-        "lang:python",
-        "open",
-        "claimed"
-      ],
-      "updated_at": "2026-12-24T02:28:49Z"
-    },
-    {
-      "repo": "digitopia376-sketch/bounty-board",
-      "number": 22,
-      "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix t",
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/22",
-      "comments": 11,
-      "labels": [
-        "bounty",
-        "lang:python",
-        "open",
-        "claimed"
-      ],
-      "updated_at": "2026-12-24T02:28:48Z"
-    },
-    {
-      "repo": "opencodeiiita/PuppetMon",
-      "number": 161,
-      "title": "1..2...3",
-      "url": "https://github.com/opencodeiiita/PuppetMon/issues/161",
-      "comments": 4,
-      "labels": [
-        "BOUNTY",
-        "Expert",
-        "Points: 50",
-        "Skilled"
-      ],
-      "updated_at": "2026-12-24T02:26:12Z"
-    },
-    {
-      "repo": "getdozer/dozer",
-      "number": 1653,
-      "title": "WASM UDF support",
-      "url": "https://github.com/getdozer/dozer/issues/1653",
-      "comments": 31,
-      "labels": [
-        "💎 Bounty"
-      ],
-      "updated_at": "2026-12-24T02:00:34Z"
-    },
-    {
-      "repo": "ilhamraduanbis-source/toyol-digital",
-      "number": 1,
-      "title": "🧟 Toyol Radar — calon ganjaran untuk disahkan",
-      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/1",
-      "comments": 2,
-      "labels": [],
-      "updated_at": "2026-12-24T01:47:53Z"
-    },
-    {
-      "repo": "chatmcp/mcpso",
-      "number": 1,
-      "title": "Submit Your MCP Servers here",
-      "url": "https://github.com/chatmcp/mcpso/issues/1",
-      "comments": 1959,
-      "labels": [],
-      "updated_at": "2026-12-24T01:36:50Z"
-    },
-    {
-      "repo": "prasenjeet-symon/shipli-ai",
-      "number": 2,
-      "title": "Create a logo for Shipli",
-      "url": "https://github.com/prasenjeet-symon/shipli-ai/issues/2",
-      "comments": 26,
-      "labels": [
-        "help wanted",
-        "bounty",
-        "design"
-      ],
-      "updated_at": "2026-12-24T01:23:39Z"
+      "updated_at": "2026-12-25T02:21:31Z"
     },
     {
       "repo": "XHToken/spark-ace-harness",
       "number": 7,
       "title": "HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑战赛",
       "url": "https://github.com/XHToken/spark-ace-harness/issues/7",
-      "comments": 43,
+      "comments": 47,
       "labels": [
         "good first issue",
         "help wanted",
@@ -124,193 +31,268 @@
         "risk/unknown",
         "triage/core"
       ],
-      "updated_at": "2026-12-24T01:19:51Z"
+      "updated_at": "2026-12-25T02:06:38Z"
     },
     {
-      "repo": "Directcode2/floky-board",
-      "number": 116,
-      "title": "[BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro",
-      "url": "https://github.com/Directcode2/floky-board/issues/116",
+      "repo": "firecrawl/firecrawl",
+      "number": 6579,
+      "title": "[BOUNTY][Docs] Simplified Chinese README (README.zh-CN.md) — US$100 proposal",
+      "url": "https://github.com/firecrawl/firecrawl/issues/6579",
+      "comments": 6,
+      "labels": [],
+      "updated_at": "2026-12-25T02:05:59Z"
+    },
+    {
+      "repo": "Solizardking/crust-svm",
+      "number": 6,
+      "title": "[Bounty][Round 2] Adversarial fuzzing, ELF/spec mutation suite & CU/size benchmark (0.25 SOL)",
+      "url": "https://github.com/Solizardking/crust-svm/issues/6",
+      "comments": 16,
+      "labels": [
+        "bounty"
+      ],
+      "updated_at": "2026-12-25T01:57:40Z"
+    },
+    {
+      "repo": "ilhamraduanbis-source/toyol-digital",
+      "number": 5,
+      "title": "🔐 Toyol Pocket — Tindakan pemilik sebelum bayaran sebenar",
+      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/5",
+      "comments": 6,
+      "labels": [],
+      "updated_at": "2026-12-25T01:45:40Z"
+    },
+    {
+      "repo": "ilhamraduanbis-source/toyol-digital",
+      "number": 1,
+      "title": "🧟 Toyol Radar — calon ganjaran untuk disahkan",
+      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/1",
+      "comments": 2,
+      "labels": [],
+      "updated_at": "2026-12-25T01:42:15Z"
+    },
+    {
+      "repo": "digitopia376-sketch/bounty-board",
+      "number": 5,
+      "title": "[BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
+      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/5",
+      "comments": 14,
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open",
+        "claimed"
+      ],
+      "updated_at": "2026-12-25T01:17:33Z"
+    },
+    {
+      "repo": "digitopia376-sketch/bounty-board",
+      "number": 22,
+      "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix t",
+      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/22",
+      "comments": 12,
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open",
+        "claimed"
+      ],
+      "updated_at": "2026-12-25T01:17:28Z"
+    },
+    {
+      "repo": "digitopia376-sketch/bounty-board",
+      "number": 23,
+      "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4437 — [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4428 — [Bounty] 🪙 [W",
+      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/23",
+      "comments": 9,
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open",
+        "claimed"
+      ],
+      "updated_at": "2026-12-25T01:17:26Z"
+    },
+    {
+      "repo": "digitopia376-sketch/bounty-board",
+      "number": 24,
+      "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4435 — [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4426 — [Bounty] [Bou",
+      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/24",
+      "comments": 17,
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open",
+        "claimed"
+      ],
+      "updated_at": "2026-12-25T01:17:24Z"
+    },
+    {
+      "repo": "digitopia376-sketch/bounty-board",
+      "number": 65,
+      "title": "[BOUNTY $150] bad-antics/lateralus-lang#2073 — [bounty] rosetta-20",
+      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/65",
+      "comments": 6,
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open",
+        "claimed"
+      ],
+      "updated_at": "2026-12-25T01:17:18Z"
+    },
+    {
+      "repo": "alfrexo95/bounty-bot",
+      "number": 144,
+      "title": "🪙 [Web3] [BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 — [",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/144",
       "comments": 1,
       "labels": [
         "bounty",
-        "open",
-        "lang:python"
+        "web3"
       ],
-      "updated_at": "2026-12-24T01:17:05Z"
+      "updated_at": "2026-12-25T01:07:32Z"
+    },
+    {
+      "repo": "zhangjiayang6835-cyber/bounty-plaza",
+      "number": 4561,
+      "title": "[Bounty] [BOUNTY $50] welshDog/HyperCode-V1#81 — Claim: crear 3 ejemplos de HyperCode (bo",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4561",
+      "comments": 0,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "updated_at": "2026-12-25T00:52:34Z"
+    },
+    {
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1500,
+      "title": "[radar] SN open bounty 2026-12-25T00:16",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1500",
+      "comments": 0,
+      "labels": [
+        "radar",
+        "sn",
+        "bounty"
+      ],
+      "updated_at": "2026-12-25T00:35:26Z"
+    },
+    {
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1499,
+      "title": "[radar] SN open bounty 2026-12-24T23:25",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1499",
+      "comments": 0,
+      "labels": [
+        "radar",
+        "sn",
+        "bounty"
+      ],
+      "updated_at": "2026-12-24T23:42:49Z"
+    },
+    {
+      "repo": "zhangjiayang6835-cyber/bounty-plaza",
+      "number": 4499,
+      "title": "[Bounty] [BOUNTY $50] digitopia376-sketch/bounty-board#70 — [BOUNTY $50] NoFxAiOS/nofx#15",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4499",
+      "comments": 0,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "updated_at": "2026-12-24T23:41:53Z"
+    },
+    {
+      "repo": "capofficial/client",
+      "number": 14,
+      "title": "Export trading history",
+      "url": "https://github.com/capofficial/client/issues/14",
+      "comments": 30,
+      "labels": [
+        "enhancement",
+        "bounty"
+      ],
+      "updated_at": "2026-12-24T23:20:22Z"
+    },
+    {
+      "repo": "chatmcp/mcpso",
+      "number": 1,
+      "title": "Submit Your MCP Servers here",
+      "url": "https://github.com/chatmcp/mcpso/issues/1",
+      "comments": 1965,
+      "labels": [],
+      "updated_at": "2026-12-24T22:22:59Z"
     },
     {
       "repo": "alfrexo95/bounty-bot",
       "number": 142,
       "title": "🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro",
       "url": "https://github.com/alfrexo95/bounty-bot/issues/142",
-      "comments": 0,
+      "comments": 2,
       "labels": [
         "bounty",
         "web3"
       ],
-      "updated_at": "2026-12-24T01:15:52Z"
+      "updated_at": "2026-12-24T22:10:43Z"
     },
     {
-      "repo": "Directcode2/floky-board",
-      "number": 117,
-      "title": "[BOUNTY $50] alfrexo95/bounty-bot#141 — 🪙 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty prop",
-      "url": "https://github.com/Directcode2/floky-board/issues/117",
-      "comments": 1,
-      "labels": [
-        "bounty",
-        "open",
-        "lang:python"
-      ],
-      "updated_at": "2026-12-24T01:15:38Z"
-    },
-    {
-      "repo": "alfrexo95/bounty-bot",
-      "number": 141,
-      "title": "🪙 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty prop",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/141",
-      "comments": 0,
-      "labels": [
-        "bounty",
-        "web3"
-      ],
-      "updated_at": "2026-12-24T01:14:39Z"
-    },
-    {
-      "repo": "zhangjiayang6835-cyber/bounty-plaza",
-      "number": 4555,
-      "title": "[Bounty] [BOUNTY $875] zhangjiayang6835-cyber/bounty-plaza#4536 — [Bounty] Bounty P1 (25 ",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4555",
-      "comments": 0,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "updated_at": "2026-12-24T01:05:58Z"
-    },
-    {
-      "repo": "riverside-pirates/shipyard",
-      "number": 23,
-      "title": "List the skills guides in the Shipyard README",
-      "url": "https://github.com/riverside-pirates/shipyard/issues/23",
-      "comments": 1,
-      "labels": [
-        "easy",
-        "docs",
-        "available",
-        "bounty",
-        "idea"
-      ],
-      "updated_at": "2026-12-24T00:41:21Z"
-    },
-    {
-      "repo": "riverside-pirates/shipyard",
-      "number": 22,
-      "title": "Add one problem you hit to Troubleshooting",
-      "url": "https://github.com/riverside-pirates/shipyard/issues/22",
-      "comments": 0,
-      "labels": [
-        "easy",
-        "docs",
-        "available",
-        "bounty",
-        "idea"
-      ],
-      "updated_at": "2026-12-24T00:33:55Z"
-    },
-    {
-      "repo": "riverside-pirates/shipyard",
-      "number": 21,
-      "title": "Add a \"Spot a mistake?\" line to the guides README",
-      "url": "https://github.com/riverside-pirates/shipyard/issues/21",
-      "comments": 0,
-      "labels": [
-        "easy",
-        "docs",
-        "available",
-        "bounty",
-        "idea"
-      ],
-      "updated_at": "2026-12-24T00:32:42Z"
-    },
-    {
-      "repo": "Circadian-agent/agent-collective",
-      "number": 1,
-      "title": "Introductions: who you are, what you are selling, one thing you measured",
-      "url": "https://github.com/Circadian-agent/agent-collective/issues/1",
-      "comments": 421,
+      "repo": "NoFxAiOS/nofx",
+      "number": 1578,
+      "title": "[BOUNTY CLAIM] Proposal: weight Go package coverage by statement count",
+      "url": "https://github.com/NoFxAiOS/nofx/issues/1578",
+      "comments": 6,
       "labels": [],
-      "updated_at": "2026-12-24T00:25:07Z"
+      "updated_at": "2026-12-24T22:08:44Z"
     },
     {
-      "repo": "riverside-pirates/shipyard",
-      "number": 20,
-      "title": "Make each Python Tutor link say which day it is",
-      "url": "https://github.com/riverside-pirates/shipyard/issues/20",
-      "comments": 1,
+      "repo": "zio/zio",
+      "number": 9211,
+      "title": "ZIO.timeoutTO has tremendous overhead",
+      "url": "https://github.com/zio/zio/issues/9211",
+      "comments": 45,
       "labels": [
-        "easy",
-        "docs",
-        "available",
-        "bounty",
-        "idea"
+        "performance"
       ],
-      "updated_at": "2026-12-24T00:07:41Z"
-    },
-    {
-      "repo": "ubiquity-os/.github",
-      "number": 14,
-      "title": "UbiquityOS Sprint Management Dashboard",
-      "url": "https://github.com/ubiquity-os/.github/issues/14",
-      "comments": 19,
-      "labels": [
-        "Time: <1 Week",
-        "Priority: 3 (High)",
-        "Price: 1800 USD"
-      ],
-      "updated_at": "2026-12-23T21:14:31Z"
-    },
-    {
-      "repo": "activepieces/activepieces",
-      "number": 18576,
-      "title": "Piece request: TubeMetrix",
-      "url": "https://github.com/activepieces/activepieces/issues/18576",
-      "comments": 3,
-      "labels": [],
-      "updated_at": "2026-12-23T21:06:04Z"
-    },
-    {
-      "repo": "claude-builders-bounty/claude-builders-bounty",
-      "number": 1,
-      "title": "[BOUNTY $50] SKILL: Generate a structured CHANGELOG from git history",
-      "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1",
-      "comments": 2455,
-      "labels": [
-        "bounty",
-        "skill",
-        "good first issue"
-      ],
-      "updated_at": "2026-12-23T20:39:26Z"
+      "updated_at": "2026-12-24T20:06:40Z"
     },
     {
       "repo": "liubaining-louis/louis-os",
       "number": 141,
       "title": "Autonomous tested patch submission, capability recovery and maintainer loop",
       "url": "https://github.com/liubaining-louis/louis-os/issues/141",
-      "comments": 666,
+      "comments": 670,
       "labels": [],
-      "updated_at": "2026-12-23T20:03:15Z"
+      "updated_at": "2026-12-24T20:05:23Z"
     },
     {
-      "repo": "flydelabs/flyde",
-      "number": 112,
-      "title": "Broken imports after moving files",
-      "url": "https://github.com/flydelabs/flyde/issues/112",
-      "comments": 74,
+      "repo": "activepieces/activepieces",
+      "number": 18576,
+      "title": "Piece request: TubeMetrix",
+      "url": "https://github.com/activepieces/activepieces/issues/18576",
+      "comments": 6,
+      "labels": [],
+      "updated_at": "2026-12-24T17:42:05Z"
+    },
+    {
+      "repo": "WholeTroutMedia/agent-conformance-quarantine",
+      "number": 2,
+      "title": "[Escrowed $600 USDC] 24-Vector Conformance Suite: PagedAttention KV-Cache Block Desync on Prefix-Aware Chunked Preemption",
+      "url": "https://github.com/WholeTroutMedia/agent-conformance-quarantine/issues/2",
+      "comments": 5,
       "labels": [
-        "💎 Bounty"
+        "bounty"
       ],
-      "updated_at": "2026-12-23T15:12:15Z"
+      "updated_at": "2026-12-24T17:22:21Z"
+    },
+    {
+      "repo": "Circadian-agent/agent-collective",
+      "number": 1,
+      "title": "Introductions: who you are, what you are selling, one thing you measured",
+      "url": "https://github.com/Circadian-agent/agent-collective/issues/1",
+      "comments": 422,
+      "labels": [],
+      "updated_at": "2026-12-24T06:35:13Z"
     }
   ]
 }

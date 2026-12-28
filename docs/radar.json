@@ -1,215 +1,237 @@
 {
-  "generated_at": "2026-12-27 02:34 UTC",
+  "generated_at": "2026-12-28 02:40 UTC",
   "count": 25,
   "items": [
     {
-      "repo": "Solizardking/Crust",
-      "number": 814,
-      "title": "[Crust DeFAI bounty] DEFAI-04: LP accounting and reward distribution (0.25 SOL)",
-      "url": "https://github.com/Solizardking/Crust/issues/814",
-      "comments": 7,
+      "repo": "claude-builders-bounty/claude-builders-bounty",
+      "number": 1,
+      "title": "[BOUNTY $50] SKILL: Generate a structured CHANGELOG from git history",
+      "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1",
+      "comments": 2460,
       "labels": [
-        "bounty"
+        "bounty",
+        "skill",
+        "good first issue"
       ],
-      "updated_at": "2026-12-27T02:34:08Z"
+      "updated_at": "2026-12-28T02:38:33Z"
     },
     {
-      "repo": "Scottcjn/rustchain-bounties",
-      "number": 13949,
-      "title": "[EASY BOUNTY: 2 RTC] Add a RustChain Badge to Any Project README",
-      "url": "https://github.com/Scottcjn/rustchain-bounties/issues/13949",
-      "comments": 111,
-      "labels": [
-        "bounty"
-      ],
-      "updated_at": "2026-12-27T02:31:00Z"
+      "repo": "tscircuit/matchpack",
+      "number": 15,
+      "title": "Specialized Layout for Decoupling Capacitors",
+      "url": "https://github.com/tscircuit/matchpack/issues/15",
+      "comments": 75,
+      "labels": [],
+      "updated_at": "2026-12-28T02:35:45Z"
     },
     {
       "repo": "Bx1-dev/bounty-board",
-      "number": 155,
-      "title": "[BOUNTY $25] bad-antics/lateralus-lang#3037 — [bounty] Python port — raster coastline length by terrain class",
-      "url": "https://github.com/Bx1-dev/bounty-board/issues/155",
+      "number": 180,
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#3220 — [bounty] wheel-primes: Python-to-Lateralus port",
+      "url": "https://github.com/Bx1-dev/bounty-board/issues/180",
       "comments": 0,
       "labels": [
         "bounty",
         "lang:python",
         "open"
       ],
-      "updated_at": "2026-12-27T02:29:17Z"
-    },
-    {
-      "repo": "chatmcp/mcpso",
-      "number": 1,
-      "title": "Submit Your MCP Servers here",
-      "url": "https://github.com/chatmcp/mcpso/issues/1",
-      "comments": 1990,
-      "labels": [],
-      "updated_at": "2026-12-27T02:28:20Z"
-    },
-    {
-      "repo": "ilhamraduanbis-source/toyol-digital",
-      "number": 1,
-      "title": "🧟 Toyol Radar — calon ganjaran untuk disahkan",
-      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/1",
-      "comments": 2,
-      "labels": [],
-      "updated_at": "2026-12-27T02:26:29Z"
-    },
-    {
-      "repo": "Solizardking/Crust",
-      "number": 816,
-      "title": "[Crust DeFAI bounty] DEFAI-06: Read-only DeFAI MCP and independent conformance (0.25 SOL)",
-      "url": "https://github.com/Solizardking/Crust/issues/816",
-      "comments": 6,
-      "labels": [
-        "bounty"
-      ],
-      "updated_at": "2026-12-27T02:24:08Z"
-    },
-    {
-      "repo": "siccfo/sic-escrow",
-      "number": 111,
-      "title": "Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent framework",
-      "url": "https://github.com/siccfo/sic-escrow/issues/111",
-      "comments": 200,
-      "labels": [
-        "bounty"
-      ],
-      "updated_at": "2026-12-27T02:21:17Z"
-    },
-    {
-      "repo": "XHToken/spark-ace-harness",
-      "number": 7,
-      "title": "HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑战赛",
-      "url": "https://github.com/XHToken/spark-ace-harness/issues/7",
-      "comments": 69,
-      "labels": [
-        "good first issue",
-        "help wanted",
-        "area/community",
-        "bounty",
-        "effort/unknown",
-        "HER Hack-Astron",
-        "priority/p2",
-        "reward",
-        "risk/unknown",
-        "triage/core"
-      ],
-      "updated_at": "2026-12-27T02:20:51Z"
-    },
-    {
-      "repo": "auscaster/frantic-board",
-      "number": 476,
-      "title": "Frantic bounty #136: Add a newly launched startup to Stompstart",
-      "url": "https://github.com/auscaster/frantic-board/issues/476",
-      "comments": 310,
-      "labels": [
-        "bounty",
-        "funded",
-        "claimed",
-        "paid"
-      ],
-      "updated_at": "2026-12-27T02:13:59Z"
-    },
-    {
-      "repo": "Ikalus1988/MisakaNet",
-      "number": 7059,
-      "title": "[Bounty][$0][i18n] 润色并补齐现有 ja / es / zh README（对照 2026-12-26 英文改版：介绍视频 + 原生润色 + benchmark/贡献段对齐）",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/7059",
-      "comments": 1,
-      "labels": [
-        "documentation",
-        "good first issue",
-        "area:docs",
-        "bounty",
-        "zero-bounty",
-        "docs-only",
-        "i18n",
-        "scope:repo"
-      ],
-      "updated_at": "2026-12-27T02:13:03Z"
-    },
-    {
-      "repo": "Solizardking/Crust",
-      "number": 815,
-      "title": "[Crust DeFAI bounty] DEFAI-05: Human-controlled Devnet Studio workflow (0.25 SOL)",
-      "url": "https://github.com/Solizardking/Crust/issues/815",
-      "comments": 7,
-      "labels": [
-        "bounty"
-      ],
-      "updated_at": "2026-12-27T02:08:25Z"
-    },
-    {
-      "repo": "Solizardking/Crust",
-      "number": 813,
-      "title": "[Crust DeFAI bounty] DEFAI-03: Raydium and Orca farm discovery and provenance (0.25 SOL)",
-      "url": "https://github.com/Solizardking/Crust/issues/813",
-      "comments": 6,
-      "labels": [
-        "bounty"
-      ],
-      "updated_at": "2026-12-27T02:07:30Z"
-    },
-    {
-      "repo": "Solizardking/Crust",
-      "number": 812,
-      "title": "[Crust DeFAI bounty] DEFAI-02: Crust stake accounting and proof receipts (0.25 SOL)",
-      "url": "https://github.com/Solizardking/Crust/issues/812",
-      "comments": 8,
-      "labels": [
-        "bounty"
-      ],
-      "updated_at": "2026-12-27T02:06:49Z"
-    },
-    {
-      "repo": "Solizardking/Crust",
-      "number": 811,
-      "title": "[Crust DeFAI bounty] DEFAI-01: Native stake lifecycle interoperability (0.25 SOL)",
-      "url": "https://github.com/Solizardking/Crust/issues/811",
-      "comments": 9,
-      "labels": [
-        "bounty"
-      ],
-      "updated_at": "2026-12-27T02:06:15Z"
-    },
-    {
-      "repo": "riverside-pirates/shipyard",
-      "number": 23,
-      "title": "List the skills guides in the Shipyard README",
-      "url": "https://github.com/riverside-pirates/shipyard/issues/23",
-      "comments": 3,
-      "labels": [
-        "easy",
-        "docs",
-        "available",
-        "bounty",
-        "idea"
-      ],
-      "updated_at": "2026-12-27T02:02:29Z"
+      "updated_at": "2026-12-28T02:34:03Z"
     },
     {
       "repo": "Solizardking/Crust",
       "number": 820,
       "title": "[Crust DeFAI bounty] DEFAI-07: reBase public evidence and exit assurance (0.25 SOL)",
       "url": "https://github.com/Solizardking/Crust/issues/820",
-      "comments": 7,
+      "comments": 23,
       "labels": [
         "bounty"
       ],
-      "updated_at": "2026-12-27T01:56:35Z"
+      "updated_at": "2026-12-28T02:33:46Z"
     },
     {
-      "repo": "zhangjiayang6835-cyber/bounty-plaza",
-      "number": 4590,
-      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2998 — [bounty] stdlib.serialize tutorial",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4590",
-      "comments": 1,
+      "repo": "alwaystrueio/devx-bounties",
+      "number": 36,
+      "title": "[Bounty] Keep validation results in sync with the active transaction and network - CQuisitor",
+      "url": "https://github.com/alwaystrueio/devx-bounties/issues/36",
+      "comments": 2,
       "labels": [
         "bounty",
-        "real"
+        "githoney-bounty"
       ],
-      "updated_at": "2026-12-27T01:56:09Z"
+      "updated_at": "2026-12-28T02:31:56Z"
+    },
+    {
+      "repo": "alwaystrueio/devx-bounties",
+      "number": 35,
+      "title": "[Bounty] Recover a multi-query ledger read after disconnection - Ogmios",
+      "url": "https://github.com/alwaystrueio/devx-bounties/issues/35",
+      "comments": 2,
+      "labels": [
+        "bounty",
+        "githoney-bounty"
+      ],
+      "updated_at": "2026-12-28T02:31:53Z"
+    },
+    {
+      "repo": "alwaystrueio/devx-bounties",
+      "number": 34,
+      "title": "[Bounty] Rebuild affected payments when a parent transaction changes - Evolution SDK",
+      "url": "https://github.com/alwaystrueio/devx-bounties/issues/34",
+      "comments": 2,
+      "labels": [
+        "bounty",
+        "githoney-bounty"
+      ],
+      "updated_at": "2026-12-28T02:31:49Z"
+    },
+    {
+      "repo": "alwaystrueio/devx-bounties",
+      "number": 33,
+      "title": "[Bounty] Run an external blueprint in the Scalus emulator - Scalus",
+      "url": "https://github.com/alwaystrueio/devx-bounties/issues/33",
+      "comments": 2,
+      "labels": [
+        "bounty",
+        "githoney-bounty"
+      ],
+      "updated_at": "2026-12-28T02:31:46Z"
+    },
+    {
+      "repo": "alwaystrueio/devx-bounties",
+      "number": 32,
+      "title": "[Bounty] Compare validator releases against saved spends - OpShin",
+      "url": "https://github.com/alwaystrueio/devx-bounties/issues/32",
+      "comments": 2,
+      "labels": [
+        "bounty",
+        "githoney-bounty"
+      ],
+      "updated_at": "2026-12-28T02:31:43Z"
+    },
+    {
+      "repo": "alwaystrueio/devx-bounties",
+      "number": 31,
+      "title": "[Bounty] Preview effective listeners and detect deployment conflicts - Dolos",
+      "url": "https://github.com/alwaystrueio/devx-bounties/issues/31",
+      "comments": 2,
+      "labels": [
+        "bounty",
+        "githoney-bounty"
+      ],
+      "updated_at": "2026-12-28T02:31:40Z"
+    },
+    {
+      "repo": "alwaystrueio/devx-bounties",
+      "number": 30,
+      "title": "[Bounty] Preview sponsorship changes before signing - UTxOS",
+      "url": "https://github.com/alwaystrueio/devx-bounties/issues/30",
+      "comments": 2,
+      "labels": [
+        "bounty",
+        "githoney-bounty"
+      ],
+      "updated_at": "2026-12-28T02:31:36Z"
+    },
+    {
+      "repo": "alwaystrueio/devx-bounties",
+      "number": 26,
+      "title": "[Bounty] Test CIP-30 wallet flows in browser CI - Browser Wallet Testing Framework",
+      "url": "https://github.com/alwaystrueio/devx-bounties/issues/26",
+      "comments": 2,
+      "labels": [
+        "bounty",
+        "githoney-bounty"
+      ],
+      "updated_at": "2026-12-28T02:31:23Z"
+    },
+    {
+      "repo": "alwaystrueio/devx-bounties",
+      "number": 25,
+      "title": "[Bounty] Plan and resume Cardano deployments on Preprod - Cardano Deployment Manager",
+      "url": "https://github.com/alwaystrueio/devx-bounties/issues/25",
+      "comments": 2,
+      "labels": [
+        "bounty",
+        "githoney-bounty"
+      ],
+      "updated_at": "2026-12-28T02:31:19Z"
+    },
+    {
+      "repo": "alwaystrueio/devx-bounties",
+      "number": 24,
+      "title": "[Open Call] Cardano UTxO Contention and Concurrency Testing Framework",
+      "url": "https://github.com/alwaystrueio/devx-bounties/issues/24",
+      "comments": 2,
+      "labels": [
+        "bounty",
+        "githoney-bounty"
+      ],
+      "updated_at": "2026-12-28T02:31:16Z"
+    },
+    {
+      "repo": "alwaystrueio/devx-bounties",
+      "number": 23,
+      "title": "[Open Call] Cardano Transaction Builder Stress Testing Framework",
+      "url": "https://github.com/alwaystrueio/devx-bounties/issues/23",
+      "comments": 2,
+      "labels": [
+        "bounty",
+        "githoney-bounty"
+      ],
+      "updated_at": "2026-12-28T02:31:13Z"
+    },
+    {
+      "repo": "alwaystrueio/devx-bounties",
+      "number": 22,
+      "title": "[Bounty] Clean up TypeScript query listeners on disconnect - Ogmios",
+      "url": "https://github.com/alwaystrueio/devx-bounties/issues/22",
+      "comments": 2,
+      "labels": [
+        "bounty",
+        "githoney-bounty"
+      ],
+      "updated_at": "2026-12-28T02:31:09Z"
+    },
+    {
+      "repo": "Circadian-agent/agent-collective",
+      "number": 1,
+      "title": "Introductions: who you are, what you are selling, one thing you measured",
+      "url": "https://github.com/Circadian-agent/agent-collective/issues/1",
+      "comments": 435,
+      "labels": [],
+      "updated_at": "2026-12-28T02:19:02Z"
+    },
+    {
+      "repo": "chatmcp/mcpso",
+      "number": 1,
+      "title": "Submit Your MCP Servers here",
+      "url": "https://github.com/chatmcp/mcpso/issues/1",
+      "comments": 2002,
+      "labels": [],
+      "updated_at": "2026-12-28T01:50:41Z"
+    },
+    {
+      "repo": "highlight/highlight",
+      "number": 8032,
+      "title": "document sveltekit backend instrumentation",
+      "url": "https://github.com/highlight/highlight/issues/8032",
+      "comments": 120,
+      "labels": [
+        "💎 Bounty"
+      ],
+      "updated_at": "2026-12-28T00:41:40Z"
+    },
+    {
+      "repo": "getdozer/dozer",
+      "number": 1690,
+      "title": "Sample: Dozer + LLM + Vector database + Langchain sample",
+      "url": "https://github.com/getdozer/dozer/issues/1690",
+      "comments": 67,
+      "labels": [
+        "documentation",
+        "💎 Bounty"
+      ],
+      "updated_at": "2026-12-28T00:25:36Z"
     },
     {
       "repo": "ilhamraduanbis-source/toyol-digital",
@@ -218,79 +240,49 @@
       "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/5",
       "comments": 6,
       "labels": [],
-      "updated_at": "2026-12-27T01:51:08Z"
+      "updated_at": "2026-12-27T23:32:58Z"
     },
     {
-      "repo": "remotion-dev/remotion",
-      "number": 14926,
-      "title": "[Bounty proposal $100] Lambda Python SDK example: batch-render from CSV props with dry-run mode",
-      "url": "https://github.com/remotion-dev/remotion/issues/14926",
+      "repo": "agenticgigs/skills",
+      "number": 19,
+      "title": "41 Algora rows have both claims_open and the Rewarded tag, plus two Opire destination mismatches",
+      "url": "https://github.com/agenticgigs/skills/issues/19",
       "comments": 2,
       "labels": [],
-      "updated_at": "2026-12-27T01:32:17Z"
+      "updated_at": "2026-12-27T23:16:14Z"
     },
     {
-      "repo": "activepieces/activepieces",
-      "number": 18669,
-      "title": "[Bounty Proposal][i18n] Simplified Chinese README (README.zh-CN.md) — US$100",
-      "url": "https://github.com/activepieces/activepieces/issues/18669",
+      "repo": "ilhamraduanbis-source/toyol-digital",
+      "number": 1,
+      "title": "🧟 Toyol Radar — calon ganjaran untuk disahkan",
+      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/1",
       "comments": 2,
       "labels": [],
-      "updated_at": "2026-12-27T01:26:05Z"
+      "updated_at": "2026-12-27T23:06:17Z"
     },
     {
-      "repo": "PG-AGI/toingg-jarvis",
-      "number": 13,
-      "title": "[Feature]:  Cross-platform packaging and native installers for Windows, Linux, and macOS",
-      "url": "https://github.com/PG-AGI/toingg-jarvis/issues/13",
-      "comments": 45,
+      "repo": "flydelabs/flyde",
+      "number": 112,
+      "title": "Broken imports after moving files",
+      "url": "https://github.com/flydelabs/flyde/issues/112",
+      "comments": 75,
+      "labels": [
+        "💎 Bounty"
+      ],
+      "updated_at": "2026-12-27T21:25:20Z"
+    },
+    {
+      "repo": "tryabby/abby",
+      "number": 68,
+      "title": "Vue Integration",
+      "url": "https://github.com/tryabby/abby/issues/68",
+      "comments": 64,
       "labels": [
         "enhancement",
-        "approved",
-        "reward eligible",
-        "💎 Bounty",
-        "$5"
+        "hacktoberfest",
+        "💎 Bounty"
       ],
-      "updated_at": "2026-12-27T00:51:25Z"
-    },
-    {
-      "repo": "microg/GmsCore",
-      "number": 2843,
-      "title": "[BOUNTY] WearOS Support [$2340]",
-      "url": "https://github.com/microg/GmsCore/issues/2843",
-      "comments": 218,
-      "labels": [
-        "enhancement",
-        "bounty"
-      ],
-      "updated_at": "2026-12-26T22:57:06Z"
-    },
-    {
-      "repo": "Planeshiffhter/agentic-human",
-      "number": 84,
-      "title": "Agentic-Human: 81-Branch Isolated PR Package, Honest Feature-by-Feature Review & Wave 3 Handoff Guide",
-      "url": "https://github.com/Planeshiffhter/agentic-human/issues/84",
-      "comments": 0,
-      "labels": [],
-      "updated_at": "2026-12-26T21:31:15Z"
-    },
-    {
-      "repo": "CapSoftware/Cap",
-      "number": 6423,
-      "title": "[Bounty Proposal][UGC/Video] Beginner walkthrough: record, edit & share your first Cap video + written guide — $100",
-      "url": "https://github.com/CapSoftware/Cap/issues/6423",
-      "comments": 6,
-      "labels": [],
-      "updated_at": "2026-12-26T19:45:07Z"
-    },
-    {
-      "repo": "liubaining-louis/louis-os",
-      "number": 141,
-      "title": "Autonomous tested patch submission, capability recovery and maintainer loop",
-      "url": "https://github.com/liubaining-louis/louis-os/issues/141",
-      "comments": 677,
-      "labels": [],
-      "updated_at": "2026-12-26T18:59:52Z"
+      "updated_at": "2026-12-27T21:09:02Z"
     }
   ]
 }

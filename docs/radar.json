@@ -1,188 +1,60 @@
 {
-  "generated_at": "2026-12-29 03:50 UTC",
+  "generated_at": "2026-12-30 02:38 UTC",
   "count": 25,
   "items": [
     {
-      "repo": "claude-builders-bounty/claude-builders-bounty",
-      "number": 4,
-      "title": "[BOUNTY $150] AGENT: Claude Code sub-agent that reviews a PR and posts a structured comment",
-      "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/4",
-      "comments": 1679,
+      "repo": "zhangjiayang6835-cyber/bounty-plaza",
+      "number": 4627,
+      "title": "[Bounty] [BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#7 — [$80 bounty] Kamra + To",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4627",
+      "comments": 1,
       "labels": [
         "bounty",
-        "agent"
+        "real"
       ],
-      "updated_at": "2026-12-29T03:39:17Z"
-    },
-    {
-      "repo": "Solizardking/Crust",
-      "number": 820,
-      "title": "[Crust DeFAI bounty] DEFAI-07: reBase public evidence and exit assurance (0.25 SOL)",
-      "url": "https://github.com/Solizardking/Crust/issues/820",
-      "comments": 49,
-      "labels": [
-        "bounty"
-      ],
-      "updated_at": "2026-12-29T02:59:00Z"
-    },
-    {
-      "repo": "Solizardking/Crust",
-      "number": 816,
-      "title": "[Crust DeFAI bounty] DEFAI-06: Read-only DeFAI MCP and independent conformance (0.25 SOL)",
-      "url": "https://github.com/Solizardking/Crust/issues/816",
-      "comments": 31,
-      "labels": [
-        "bounty"
-      ],
-      "updated_at": "2026-12-29T02:58:55Z"
-    },
-    {
-      "repo": "Solizardking/Crust",
-      "number": 813,
-      "title": "[Crust DeFAI bounty] DEFAI-03: Raydium and Orca farm discovery and provenance (0.25 SOL)",
-      "url": "https://github.com/Solizardking/Crust/issues/813",
-      "comments": 22,
-      "labels": [
-        "bounty"
-      ],
-      "updated_at": "2026-12-29T02:58:51Z"
-    },
-    {
-      "repo": "Solizardking/Crust",
-      "number": 812,
-      "title": "[Crust DeFAI bounty] DEFAI-02: Crust stake accounting and proof receipts (0.25 SOL)",
-      "url": "https://github.com/Solizardking/Crust/issues/812",
-      "comments": 26,
-      "labels": [
-        "bounty"
-      ],
-      "updated_at": "2026-12-29T02:58:46Z"
-    },
-    {
-      "repo": "arakoodev/EdgeChains",
-      "number": 290,
-      "title": "BOUNTY: integrate AWS Comprehend as a utility to redact data",
-      "url": "https://github.com/arakoodev/EdgeChains/issues/290",
-      "comments": 148,
-      "labels": [
-        "💎 Bounty",
-        "$50"
-      ],
-      "updated_at": "2026-12-29T02:56:16Z"
+      "updated_at": "2026-12-30T02:36:45Z"
     },
     {
       "repo": "zhangjiayang6835-cyber/bounty-plaza",
       "number": 4635,
       "title": "[Bounty] [BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#6 — [$50 bounty] Kamra + To",
       "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4635",
-      "comments": 0,
+      "comments": 1,
       "labels": [
         "bounty",
         "real"
       ],
-      "updated_at": "2026-12-29T02:51:10Z"
+      "updated_at": "2026-12-30T02:36:44Z"
     },
     {
       "repo": "zhangjiayang6835-cyber/bounty-plaza",
-      "number": 4637,
-      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3259 — [bounty] Python port — find the sh",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4637",
+      "number": 4636,
+      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3258 — [bounty] stdlib.csv tutorial — rep",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4636",
       "comments": 2,
       "labels": [
         "bounty",
         "real"
       ],
-      "updated_at": "2026-12-29T02:42:29Z"
+      "updated_at": "2026-12-30T02:36:43Z"
     },
     {
-      "repo": "relayhop/sn-monetization-runtime",
-      "number": 1513,
-      "title": "[radar] SN open bounty 2026-12-29T02:19",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1513",
-      "comments": 0,
-      "labels": [
-        "radar",
-        "sn",
-        "bounty"
-      ],
-      "updated_at": "2026-12-29T02:24:55Z"
-    },
-    {
-      "repo": "Solizardking/Crust",
-      "number": 814,
-      "title": "[Crust DeFAI bounty] DEFAI-04: LP accounting and reward distribution (0.25 SOL)",
-      "url": "https://github.com/Solizardking/Crust/issues/814",
-      "comments": 44,
+      "repo": "SPLURT-Station/S.P.L.U.R.T-tg",
+      "number": 1492,
+      "title": "[BOUNTY] Suggestion #1383",
+      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1492",
+      "comments": 4,
       "labels": [
         "bounty"
       ],
-      "updated_at": "2026-12-29T02:15:20Z"
-    },
-    {
-      "repo": "chatmcp/mcpso",
-      "number": 1,
-      "title": "Submit Your MCP Servers here",
-      "url": "https://github.com/chatmcp/mcpso/issues/1",
-      "comments": 2016,
-      "labels": [],
-      "updated_at": "2026-12-29T02:07:48Z"
-    },
-    {
-      "repo": "ilhamraduanbis-source/toyol-digital",
-      "number": 1,
-      "title": "🧟 Toyol Radar — calon ganjaran untuk disahkan",
-      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/1",
-      "comments": 2,
-      "labels": [],
-      "updated_at": "2026-12-29T01:55:36Z"
-    },
-    {
-      "repo": "hanzoai/engine",
-      "number": 91,
-      "title": "Incremental GPU checkpointing for paused jobs (GCR)",
-      "url": "https://github.com/hanzoai/engine/issues/91",
-      "comments": 2,
-      "labels": [
-        "help wanted",
-        "bounty",
-        "p1",
-        "perf",
-        "research",
-        "hip-1346",
-        "triaged"
-      ],
-      "updated_at": "2026-12-29T01:16:42Z"
-    },
-    {
-      "repo": "Scottcjn/rustchain-bounties",
-      "number": 13224,
-      "title": "[BOUNTY: up to 17 RTC · 67 RTC pool] Tear apart RIP-0301 — paid design critique",
-      "url": "https://github.com/Scottcjn/rustchain-bounties/issues/13224",
-      "comments": 43,
-      "labels": [
-        "bounty"
-      ],
-      "updated_at": "2026-12-29T01:00:54Z"
-    },
-    {
-      "repo": "Scottcjn/rustchain-bounties",
-      "number": 100,
-      "title": "[BOUNTY] Discovery Mode — Find Elyan Labs Software, Open PRs, Earn RTC",
-      "url": "https://github.com/Scottcjn/rustchain-bounties/issues/100",
-      "comments": 182,
-      "labels": [
-        "bounty",
-        "open",
-        "community"
-      ],
-      "updated_at": "2026-12-29T00:57:52Z"
+      "updated_at": "2026-12-30T02:31:21Z"
     },
     {
       "repo": "XHToken/spark-ace-harness",
       "number": 7,
       "title": "HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑战赛",
       "url": "https://github.com/XHToken/spark-ace-harness/issues/7",
-      "comments": 84,
+      "comments": 87,
       "labels": [
         "good first issue",
         "help wanted",
@@ -195,61 +67,34 @@
         "risk/unknown",
         "triage/core"
       ],
-      "updated_at": "2026-12-29T00:43:22Z"
+      "updated_at": "2026-12-30T02:26:30Z"
     },
     {
-      "repo": "Scottcjn/rustchain-bounties",
-      "number": 753,
-      "title": "[BOUNTY: 5-10 RTC] BoTTube OEmbed Protocol — Rich Link Previews Everywhere",
-      "url": "https://github.com/Scottcjn/rustchain-bounties/issues/753",
-      "comments": 32,
-      "labels": [
-        "good first issue",
-        "bounty",
-        "bottube",
-        "development"
-      ],
-      "updated_at": "2026-12-29T00:40:57Z"
-    },
-    {
-      "repo": "Scottcjn/rustchain-bounties",
-      "number": 2292,
-      "title": "BCOS v2: Badge generator web tool",
-      "url": "https://github.com/Scottcjn/rustchain-bounties/issues/2292",
-      "comments": 29,
-      "labels": [
-        "bounty",
-        "bcos",
-        "web"
-      ],
-      "updated_at": "2026-12-29T00:36:41Z"
-    },
-    {
-      "repo": "Circadian-agent/agent-collective",
+      "repo": "ilhamraduanbis-source/toyol-digital",
       "number": 1,
-      "title": "Introductions: who you are, what you are selling, one thing you measured",
-      "url": "https://github.com/Circadian-agent/agent-collective/issues/1",
-      "comments": 446,
+      "title": "🧟 Toyol Radar — calon ganjaran untuk disahkan",
+      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/1",
+      "comments": 2,
       "labels": [],
-      "updated_at": "2026-12-29T00:25:48Z"
+      "updated_at": "2026-12-30T02:04:10Z"
+    },
+    {
+      "repo": "chatmcp/mcpso",
+      "number": 1,
+      "title": "Submit Your MCP Servers here",
+      "url": "https://github.com/chatmcp/mcpso/issues/1",
+      "comments": 2023,
+      "labels": [],
+      "updated_at": "2026-12-30T01:42:19Z"
     },
     {
       "repo": "CapSoftware/Cap",
       "number": 6504,
       "title": "[Bounty Proposal][Docs] Simplified Chinese (zh-CN) CONTRIBUTING guide — US$75",
       "url": "https://github.com/CapSoftware/Cap/issues/6504",
-      "comments": 3,
+      "comments": 8,
       "labels": [],
-      "updated_at": "2026-12-29T00:04:47Z"
-    },
-    {
-      "repo": "liubaining-louis/louis-os",
-      "number": 141,
-      "title": "Autonomous tested patch submission, capability recovery and maintainer loop",
-      "url": "https://github.com/liubaining-louis/louis-os/issues/141",
-      "comments": 685,
-      "labels": [],
-      "updated_at": "2026-12-28T23:54:39Z"
+      "updated_at": "2026-12-30T01:35:38Z"
     },
     {
       "repo": "ilhamraduanbis-source/toyol-digital",
@@ -258,39 +103,206 @@
       "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/5",
       "comments": 6,
       "labels": [],
-      "updated_at": "2026-12-28T21:58:52Z"
+      "updated_at": "2026-12-30T01:31:03Z"
+    },
+    {
+      "repo": "siccfo/sic-escrow",
+      "number": 111,
+      "title": "Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent framework",
+      "url": "https://github.com/siccfo/sic-escrow/issues/111",
+      "comments": 256,
+      "labels": [
+        "bounty"
+      ],
+      "updated_at": "2026-12-30T00:33:13Z"
+    },
+    {
+      "repo": "weilixiong/zeroeye",
+      "number": 1,
+      "title": "[$30 BOUNTY] [Python] Fix HighMemoryUsage alert ratio expression",
+      "url": "https://github.com/weilixiong/zeroeye/issues/1",
+      "comments": 18,
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "bounty",
+        "language:python"
+      ],
+      "updated_at": "2026-12-29T22:17:11Z"
+    },
+    {
+      "repo": "Scottcjn/rustchain-bounties",
+      "number": 16471,
+      "title": "[BOUNTY: 35 RTC + 10/defect] Audit the payout pipeline for silent-success failures",
+      "url": "https://github.com/Scottcjn/rustchain-bounties/issues/16471",
+      "comments": 209,
+      "labels": [
+        "bounty"
+      ],
+      "updated_at": "2026-12-29T21:37:02Z"
+    },
+    {
+      "repo": "warpspeedopen-source/warpspeed-bounties",
+      "number": 6,
+      "title": "[PAID BOUNTY - $660] Enhanced Image Preview",
+      "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/issues/6",
+      "comments": 40,
+      "labels": [
+        "help wanted",
+        "bounty",
+        "paid",
+        "open",
+        "typescript",
+        "ui",
+        "react-native",
+        "frontend"
+      ],
+      "updated_at": "2026-12-29T21:31:06Z"
+    },
+    {
+      "repo": "liubaining-louis/louis-os",
+      "number": 141,
+      "title": "Autonomous tested patch submission, capability recovery and maintainer loop",
+      "url": "https://github.com/liubaining-louis/louis-os/issues/141",
+      "comments": 689,
+      "labels": [],
+      "updated_at": "2026-12-29T21:25:44Z"
+    },
+    {
+      "repo": "prasenjeet-symon/shipli-ai",
+      "number": 2,
+      "title": "Create a logo for Shipli",
+      "url": "https://github.com/prasenjeet-symon/shipli-ai/issues/2",
+      "comments": 41,
+      "labels": [
+        "help wanted",
+        "bounty",
+        "design"
+      ],
+      "updated_at": "2026-12-29T20:53:35Z"
+    },
+    {
+      "repo": "Solizardking/Crust",
+      "number": 813,
+      "title": "[Crust DeFAI bounty] DEFAI-03: Raydium and Orca farm discovery and provenance (0.25 SOL)",
+      "url": "https://github.com/Solizardking/Crust/issues/813",
+      "comments": 26,
+      "labels": [
+        "bounty"
+      ],
+      "updated_at": "2026-12-29T20:47:49Z"
+    },
+    {
+      "repo": "hanzoai/vfs",
+      "number": 13,
+      "title": "FUSE writeback cache and the write acknowledgement contract",
+      "url": "https://github.com/hanzoai/vfs/issues/13",
+      "comments": 3,
+      "labels": [
+        "help wanted",
+        "p0",
+        "perf",
+        "research",
+        "bounty",
+        "hip-1342",
+        "triaged"
+      ],
+      "updated_at": "2026-12-29T19:55:18Z"
+    },
+    {
+      "repo": "Daisuke134/anicca",
+      "number": 995,
+      "title": "self-improve: model-flagged: bounty cadence contract (increment kind on ga",
+      "url": "https://github.com/Daisuke134/anicca/issues/995",
+      "comments": 4,
+      "labels": [
+        "area:runtime",
+        "owner:command-code",
+        "status:stale"
+      ],
+      "updated_at": "2026-12-29T19:49:08Z"
+    },
+    {
+      "repo": "Solizardking/crust-svm",
+      "number": 7,
+      "title": "[Bounty][Round 2] Close one core PR #2 limit (optimizer speedup, u128, or duplicate accounts) (0.25 SOL)",
+      "url": "https://github.com/Solizardking/crust-svm/issues/7",
+      "comments": 10,
+      "labels": [
+        "bounty"
+      ],
+      "updated_at": "2026-12-29T19:48:10Z"
+    },
+    {
+      "repo": "hanzoai/research",
+      "number": 6,
+      "title": "Community bounty: Persistent local belief graphs and multimodal event evaluation",
+      "url": "https://github.com/hanzoai/research/issues/6",
+      "comments": 37,
+      "labels": [
+        "help wanted",
+        "bounty",
+        "triaged"
+      ],
+      "updated_at": "2026-12-29T18:48:57Z"
+    },
+    {
+      "repo": "hanzoai/mcp",
+      "number": 47,
+      "title": "[Bounty #33] Risky-tool simulation · agents / mcp (ToolEmu)",
+      "url": "https://github.com/hanzoai/mcp/issues/47",
+      "comments": 7,
+      "labels": [
+        "help wanted",
+        "bounty",
+        "research",
+        "security",
+        "triaged"
+      ],
+      "updated_at": "2026-12-29T18:15:18Z"
     },
     {
       "repo": "microg/GmsCore",
       "number": 2843,
       "title": "[BOUNTY] WearOS Support [$2340]",
       "url": "https://github.com/microg/GmsCore/issues/2843",
-      "comments": 222,
+      "comments": 226,
       "labels": [
         "enhancement",
         "bounty"
       ],
-      "updated_at": "2026-12-28T20:44:50Z"
+      "updated_at": "2026-12-29T15:09:58Z"
     },
     {
       "repo": "microg/GmsCore",
       "number": 580,
       "title": "What's the status on Google Cast implementation?",
       "url": "https://github.com/microg/GmsCore/issues/580",
-      "comments": 79,
+      "comments": 80,
       "labels": [
         "📺 Chromecast"
       ],
-      "updated_at": "2026-12-28T19:49:11Z"
+      "updated_at": "2026-12-29T15:09:44Z"
     },
     {
-      "repo": "quoze62/bounty-honeypot-blocklist",
+      "repo": "Circadian-agent/agent-collective",
       "number": 1,
-      "title": "Does the starbasedb award entry apply only to issue 71?",
-      "url": "https://github.com/quoze62/bounty-honeypot-blocklist/issues/1",
-      "comments": 0,
+      "title": "Introductions: who you are, what you are selling, one thing you measured",
+      "url": "https://github.com/Circadian-agent/agent-collective/issues/1",
+      "comments": 448,
       "labels": [],
-      "updated_at": "2026-12-28T19:47:49Z"
+      "updated_at": "2026-12-29T12:06:11Z"
+    },
+    {
+      "repo": "hanoi96international-gif/Test",
+      "number": 1,
+      "title": "🎯 Bounty-Radar",
+      "url": "https://github.com/hanoi96international-gif/Test/issues/1",
+      "comments": 82,
+      "labels": [
+        "bounty-radar"
+      ],
+      "updated_at": "2026-12-29T07:21:46Z"
     }
   ]
 }

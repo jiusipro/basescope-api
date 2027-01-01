@@ -1,52 +1,7 @@
 {
-  "generated_at": "2026-12-31 02:38 UTC",
+  "generated_at": "2027-01-01 02:41 UTC",
   "count": 25,
   "items": [
-    {
-      "repo": "hanzoai/research",
-      "number": 9,
-      "title": "Community bounty: World-model and continual-learning literature review",
-      "url": "https://github.com/hanzoai/research/issues/9",
-      "comments": 28,
-      "labels": [
-        "help wanted",
-        "bounty",
-        "triaged"
-      ],
-      "updated_at": "2026-12-31T02:32:55Z"
-    },
-    {
-      "repo": "highlight/highlight",
-      "number": 8032,
-      "title": "document sveltekit backend instrumentation",
-      "url": "https://github.com/highlight/highlight/issues/8032",
-      "comments": 121,
-      "labels": [
-        "💎 Bounty"
-      ],
-      "updated_at": "2026-12-31T01:01:47Z"
-    },
-    {
-      "repo": "chatmcp/mcpso",
-      "number": 1,
-      "title": "Submit Your MCP Servers here",
-      "url": "https://github.com/chatmcp/mcpso/issues/1",
-      "comments": 2038,
-      "labels": [],
-      "updated_at": "2026-12-31T00:51:36Z"
-    },
-    {
-      "repo": "INDIGOAZUL/la-tanda-web",
-      "number": 450,
-      "title": "[BUG] Install banner covers the header on Android and comes back after closing",
-      "url": "https://github.com/INDIGOAZUL/la-tanda-web/issues/450",
-      "comments": 1,
-      "labels": [
-        "bug",
-        "bounty"
-      ],
-      "updated_at": "2026-12-30T23:54:37Z"
-    },
     {
       "repo": "ilhamraduanbis-source/toyol-digital",
       "number": 1,
@@ -54,69 +9,195 @@
       "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/1",
       "comments": 2,
       "labels": [],
-      "updated_at": "2026-12-30T23:53:16Z"
+      "updated_at": "2027-01-01T02:38:08Z"
+    },
+    {
+      "repo": "tscircuit/docs",
+      "number": 886,
+      "title": "Migrate schematic-only ESP32 module circuit example bounty from archived docs-old#47",
+      "url": "https://github.com/tscircuit/docs/issues/886",
+      "comments": 9,
+      "labels": [
+        "no-issue-activity"
+      ],
+      "updated_at": "2027-01-01T01:37:12Z"
+    },
+    {
+      "repo": "gundarev/BountyScout",
+      "number": 73,
+      "title": "🎯 Bounty Alert: 8 New Opportunityies found",
+      "url": "https://github.com/gundarev/BountyScout/issues/73",
+      "comments": 0,
+      "labels": [
+        "bounty-alert"
+      ],
+      "updated_at": "2027-01-01T01:07:15Z"
+    },
+    {
+      "repo": "prasenjeet-symon/shipli-ai",
+      "number": 2,
+      "title": "Create a logo for Shipli",
+      "url": "https://github.com/prasenjeet-symon/shipli-ai/issues/2",
+      "comments": 47,
+      "labels": [
+        "help wanted",
+        "bounty",
+        "design"
+      ],
+      "updated_at": "2027-01-01T00:49:42Z"
+    },
+    {
+      "repo": "hanzoai/chat",
+      "number": 3,
+      "title": "[Intern] Static SPA build against local `hanzoai/engine` + Playwright streaming smoke tests",
+      "url": "https://github.com/hanzoai/chat/issues/3",
+      "comments": 4,
+      "labels": [
+        "bounty",
+        "intern",
+        "triaged"
+      ],
+      "updated_at": "2027-01-01T00:40:41Z"
     },
     {
       "repo": "Circadian-agent/agent-collective",
       "number": 1,
       "title": "Introductions: who you are, what you are selling, one thing you measured",
       "url": "https://github.com/Circadian-agent/agent-collective/issues/1",
-      "comments": 453,
+      "comments": 476,
       "labels": [],
-      "updated_at": "2026-12-30T23:32:10Z"
+      "updated_at": "2027-01-01T00:32:42Z"
     },
     {
-      "repo": "iii123iii/Crystal-PDF",
-      "number": 3,
-      "title": "Bug bounty 100 usd to whoever makes my landing page responsive for mobile",
-      "url": "https://github.com/iii123iii/Crystal-PDF/issues/3",
-      "comments": 93,
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1517,
+      "title": "[radar] SN open bounty 2027-01-01T00:18",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1517",
+      "comments": 0,
       "labels": [
-        "bug",
-        "bounty",
-        "opire",
-        "100$",
-        "money"
+        "radar",
+        "sn",
+        "bounty"
       ],
-      "updated_at": "2026-12-30T22:45:35Z"
+      "updated_at": "2027-01-01T00:27:57Z"
+    },
+    {
+      "repo": "agenticgigs/skills",
+      "number": 19,
+      "title": "41 Algora rows have both claims_open and the Rewarded tag, plus two Opire destination mismatches",
+      "url": "https://github.com/agenticgigs/skills/issues/19",
+      "comments": 3,
+      "labels": [],
+      "updated_at": "2027-01-01T00:25:13Z"
     },
     {
       "repo": "claude-builders-bounty/claude-builders-bounty",
       "number": 1,
       "title": "[BOUNTY $50] SKILL: Generate a structured CHANGELOG from git history",
       "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1",
-      "comments": 2461,
+      "comments": 2460,
       "labels": [
         "bounty",
         "skill",
         "good first issue"
       ],
-      "updated_at": "2026-12-30T22:43:13Z"
+      "updated_at": "2026-12-31T23:38:49Z"
     },
     {
-      "repo": "hanzoai/engine",
-      "number": 66,
-      "title": "Proof of AI: CPU-verifiable GPU matrix products (Hanzo execution side)",
-      "url": "https://github.com/hanzoai/engine/issues/66",
-      "comments": 4,
+      "repo": "chatmcp/mcpso",
+      "number": 1,
+      "title": "Submit Your MCP Servers here",
+      "url": "https://github.com/chatmcp/mcpso/issues/1",
+      "comments": 2052,
+      "labels": [],
+      "updated_at": "2026-12-31T23:33:05Z"
+    },
+    {
+      "repo": "ilhamraduanbis-source/toyol-digital",
+      "number": 5,
+      "title": "🔐 Toyol Pocket — Tindakan pemilik sebelum bayaran sebenar",
+      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/5",
+      "comments": 6,
+      "labels": [],
+      "updated_at": "2026-12-31T23:16:14Z"
+    },
+    {
+      "repo": "hanzoai/mcp",
+      "number": 47,
+      "title": "[Bounty #33] Risky-tool simulation · agents / mcp (ToolEmu)",
+      "url": "https://github.com/hanzoai/mcp/issues/47",
+      "comments": 9,
       "labels": [
         "help wanted",
         "bounty",
-        "p0",
         "research",
-        "decentralized",
-        "proof-of-ai",
-        "hip-1350",
+        "security",
         "triaged"
       ],
-      "updated_at": "2026-12-30T22:39:15Z"
+      "updated_at": "2026-12-31T23:01:11Z"
+    },
+    {
+      "repo": "hanzoai/mcp",
+      "number": 44,
+      "title": "Agent-computer interface optimization (SWE-agent)",
+      "url": "https://github.com/hanzoai/mcp/issues/44",
+      "comments": 5,
+      "labels": [
+        "help wanted",
+        "bounty",
+        "research",
+        "hip-1348",
+        "p2",
+        "perf",
+        "triaged"
+      ],
+      "updated_at": "2026-12-31T22:59:14Z"
+    },
+    {
+      "repo": "microg/GmsCore",
+      "number": 2843,
+      "title": "[BOUNTY] WearOS Support [$2340]",
+      "url": "https://github.com/microg/GmsCore/issues/2843",
+      "comments": 227,
+      "labels": [
+        "enhancement",
+        "bounty"
+      ],
+      "updated_at": "2026-12-31T22:49:09Z"
+    },
+    {
+      "repo": "Scottcjn/rustchain-bounties",
+      "number": 1618,
+      "title": "[EASY BOUNTY: 1 RTC] Report any accessibility issue in BoTTube UI",
+      "url": "https://github.com/Scottcjn/rustchain-bounties/issues/1618",
+      "comments": 138,
+      "labels": [
+        "good first issue",
+        "bounty",
+        "easy",
+        "accessibility"
+      ],
+      "updated_at": "2026-12-31T22:34:29Z"
+    },
+    {
+      "repo": "hanzoai/app",
+      "number": 140,
+      "title": "[Intern] Build a reference open-source App Mod (`@hanzo/mod`) mounted into the `@hanzo/app` siderail",
+      "url": "https://github.com/hanzoai/app/issues/140",
+      "comments": 3,
+      "labels": [
+        "bounty",
+        "intern",
+        "triaged"
+      ],
+      "updated_at": "2026-12-31T22:25:22Z"
     },
     {
       "repo": "hanzoai/engine",
-      "number": 52,
-      "title": "Long-context cache selection: retrieval heads vs streaming heads",
-      "url": "https://github.com/hanzoai/engine/issues/52",
-      "comments": 4,
+      "number": 56,
+      "title": "Continuous batching, chunked prefill and latency-aware scheduling",
+      "url": "https://github.com/hanzoai/engine/issues/56",
+      "comments": 6,
       "labels": [
         "help wanted",
         "bounty",
@@ -126,171 +207,106 @@
         "hip-1346",
         "triaged"
       ],
-      "updated_at": "2026-12-30T22:39:10Z"
+      "updated_at": "2026-12-31T21:43:06Z"
     },
     {
-      "repo": "ilhamraduanbis-source/toyol-digital",
-      "number": 5,
-      "title": "🔐 Toyol Pocket — Tindakan pemilik sebelum bayaran sebenar",
-      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/5",
-      "comments": 6,
-      "labels": [],
-      "updated_at": "2026-12-30T22:23:48Z"
-    },
-    {
-      "repo": "getdozer/dozer",
-      "number": 1659,
-      "title": "Support for `IN` clause in streaming SQL",
-      "url": "https://github.com/getdozer/dozer/issues/1659",
-      "comments": 53,
+      "repo": "alfrexo95/bounty-bot",
+      "number": 132,
+      "title": "🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/132",
+      "comments": 4,
       "labels": [
-        "💎 Bounty"
+        "bounty",
+        "web3"
       ],
-      "updated_at": "2026-12-30T22:20:56Z"
-    },
-    {
-      "repo": "onyx-dot-app/onyx",
-      "number": 2281,
-      "title": "Jira Service Management Connector",
-      "url": "https://github.com/onyx-dot-app/onyx/issues/2281",
-      "comments": 229,
-      "labels": [
-        "enhancement",
-        "maintainer approved",
-        "💎 Bounty"
-      ],
-      "updated_at": "2026-12-30T22:08:30Z"
-    },
-    {
-      "repo": "CapSoftware/Cap",
-      "number": 109,
-      "title": "Reduce CPU / memory usage whilst recording",
-      "url": "https://github.com/CapSoftware/Cap/issues/109",
-      "comments": 15,
-      "labels": [
-        "bug"
-      ],
-      "updated_at": "2026-12-30T21:07:59Z"
-    },
-    {
-      "repo": "Spectral-Finance/lux",
-      "number": 67,
-      "title": "Telegram Analytics and Monitoring ($1,200)",
-      "url": "https://github.com/Spectral-Finance/lux/issues/67",
-      "comments": 16,
-      "labels": [
-        "bounty"
-      ],
-      "updated_at": "2026-12-30T21:07:50Z"
-    },
-    {
-      "repo": "Spectral-Finance/lux",
-      "number": 65,
-      "title": "Telegram Group Management ($1,800)",
-      "url": "https://github.com/Spectral-Finance/lux/issues/65",
-      "comments": 11,
-      "labels": [
-        "bounty"
-      ],
-      "updated_at": "2026-12-30T21:07:46Z"
-    },
-    {
-      "repo": "Spectral-Finance/lux",
-      "number": 63,
-      "title": "Telegram Message Processing ($2,000)",
-      "url": "https://github.com/Spectral-Finance/lux/issues/63",
-      "comments": 16,
-      "labels": [
-        "bounty"
-      ],
-      "updated_at": "2026-12-30T21:07:43Z"
-    },
-    {
-      "repo": "Spectral-Finance/lux",
-      "number": 72,
-      "title": "YouTube Analytics and Growth Engine $2,000",
-      "url": "https://github.com/Spectral-Finance/lux/issues/72",
-      "comments": 10,
-      "labels": [
-        "bounty"
-      ],
-      "updated_at": "2026-12-30T21:07:40Z"
-    },
-    {
-      "repo": "Spectral-Finance/lux",
-      "number": 70,
-      "title": "YouTube Community Management and Engagement $2,000",
-      "url": "https://github.com/Spectral-Finance/lux/issues/70",
-      "comments": 7,
-      "labels": [
-        "bounty"
-      ],
-      "updated_at": "2026-12-30T21:07:37Z"
-    },
-    {
-      "repo": "Spectral-Finance/lux",
-      "number": 71,
-      "title": "YouTube Content Creation Pipeline $2,500",
-      "url": "https://github.com/Spectral-Finance/lux/issues/71",
-      "comments": 12,
-      "labels": [
-        "bounty"
-      ],
-      "updated_at": "2026-12-30T20:59:38Z"
-    },
-    {
-      "repo": "Spectral-Finance/lux",
-      "number": 58,
-      "title": "Twitter API Core Integration ($2,500)",
-      "url": "https://github.com/Spectral-Finance/lux/issues/58",
-      "comments": 25,
-      "labels": [
-        "bounty"
-      ],
-      "updated_at": "2026-12-30T20:59:34Z"
-    },
-    {
-      "repo": "Spectral-Finance/lux",
-      "number": 62,
-      "title": "Telegram Core API Integration ($2,500)",
-      "url": "https://github.com/Spectral-Finance/lux/issues/62",
-      "comments": 32,
-      "labels": [
-        "bounty"
-      ],
-      "updated_at": "2026-12-30T20:59:30Z"
-    },
-    {
-      "repo": "Spectral-Finance/lux",
-      "number": 69,
-      "title": "YouTube Content Intelligence System $2,500",
-      "url": "https://github.com/Spectral-Finance/lux/issues/69",
-      "comments": 11,
-      "labels": [
-        "bounty"
-      ],
-      "updated_at": "2026-12-30T20:59:26Z"
+      "updated_at": "2026-12-31T21:27:26Z"
     },
     {
       "repo": "liubaining-louis/louis-os",
       "number": 141,
       "title": "Autonomous tested patch submission, capability recovery and maintainer loop",
       "url": "https://github.com/liubaining-louis/louis-os/issues/141",
-      "comments": 692,
+      "comments": 696,
       "labels": [],
-      "updated_at": "2026-12-30T20:49:57Z"
+      "updated_at": "2026-12-31T21:00:37Z"
+    },
+    {
+      "repo": "Solizardking/crust-svm",
+      "number": 7,
+      "title": "[Bounty][Round 2] Close one core PR #2 limit (optimizer speedup, u128, or duplicate accounts) (0.25 SOL)",
+      "url": "https://github.com/Solizardking/crust-svm/issues/7",
+      "comments": 13,
+      "labels": [
+        "bounty"
+      ],
+      "updated_at": "2026-12-31T19:22:13Z"
+    },
+    {
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1516,
+      "title": "[radar] SN open bounty 2026-12-31T18:36",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1516",
+      "comments": 0,
+      "labels": [
+        "radar",
+        "sn",
+        "bounty"
+      ],
+      "updated_at": "2026-12-31T18:49:10Z"
+    },
+    {
+      "repo": "fyne-io/fyne",
+      "number": 142,
+      "title": "Add drag and drop support",
+      "url": "https://github.com/fyne-io/fyne/issues/142",
+      "comments": 45,
+      "labels": [
+        "Design",
+        "Bounty"
+      ],
+      "updated_at": "2026-12-31T18:29:43Z"
+    },
+    {
+      "repo": "SecureBananaLabs/bug-bounty",
+      "number": 1735,
+      "title": "Bug: Rate limiter should count malformed JSON before body parsing",
+      "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/1735",
+      "comments": 8,
+      "labels": [
+        "bug",
+        "good first issue",
+        "help wanted",
+        "bug bounty",
+        "AI agent friendly",
+        "bounty",
+        "💎 Bounty",
+        "$430"
+      ],
+      "updated_at": "2026-12-31T18:03:10Z"
     },
     {
       "repo": "zio/zio",
-      "number": 9909,
-      "title": "Create test suite that tests the correct behaviour of `ZIOApp`",
-      "url": "https://github.com/zio/zio/issues/9909",
-      "comments": 15,
+      "number": 9810,
+      "title": "ZStreams buffer(1) is buffering 2.",
+      "url": "https://github.com/zio/zio/issues/9810",
+      "comments": 8,
       "labels": [
-        "maintenance",
-        "module: core"
+        "bug",
+        "module: streams"
       ],
-      "updated_at": "2026-12-30T20:29:24Z"
+      "updated_at": "2026-12-31T14:58:46Z"
+    },
+    {
+      "repo": "zio/zio",
+      "number": 9101,
+      "title": "zio.test.Gen generates the same data every time in certain conditions ",
+      "url": "https://github.com/zio/zio/issues/9101",
+      "comments": 8,
+      "labels": [
+        "bug",
+        "module: test"
+      ],
+      "updated_at": "2026-12-31T14:57:40Z"
     }
   ]
 }

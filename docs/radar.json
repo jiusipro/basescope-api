@@ -1,7 +1,21 @@
 {
-  "generated_at": "2027-01-01 02:41 UTC",
+  "generated_at": "2027-01-02 02:34 UTC",
   "count": 25,
   "items": [
+    {
+      "repo": "omacom/omarchy-plugin-marketplace",
+      "number": 20448,
+      "title": "[Plugin]: Bounty Board",
+      "url": "https://github.com/omacom/omarchy-plugin-marketplace/issues/20448",
+      "comments": 3,
+      "labels": [
+        "submission",
+        "validated",
+        "needs-fixes",
+        "security-review-required"
+      ],
+      "updated_at": "2027-01-02T02:08:40Z"
+    },
     {
       "repo": "ilhamraduanbis-source/toyol-digital",
       "number": 1,
@@ -9,108 +23,7 @@
       "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/1",
       "comments": 2,
       "labels": [],
-      "updated_at": "2027-01-01T02:38:08Z"
-    },
-    {
-      "repo": "tscircuit/docs",
-      "number": 886,
-      "title": "Migrate schematic-only ESP32 module circuit example bounty from archived docs-old#47",
-      "url": "https://github.com/tscircuit/docs/issues/886",
-      "comments": 9,
-      "labels": [
-        "no-issue-activity"
-      ],
-      "updated_at": "2027-01-01T01:37:12Z"
-    },
-    {
-      "repo": "gundarev/BountyScout",
-      "number": 73,
-      "title": "🎯 Bounty Alert: 8 New Opportunityies found",
-      "url": "https://github.com/gundarev/BountyScout/issues/73",
-      "comments": 0,
-      "labels": [
-        "bounty-alert"
-      ],
-      "updated_at": "2027-01-01T01:07:15Z"
-    },
-    {
-      "repo": "prasenjeet-symon/shipli-ai",
-      "number": 2,
-      "title": "Create a logo for Shipli",
-      "url": "https://github.com/prasenjeet-symon/shipli-ai/issues/2",
-      "comments": 47,
-      "labels": [
-        "help wanted",
-        "bounty",
-        "design"
-      ],
-      "updated_at": "2027-01-01T00:49:42Z"
-    },
-    {
-      "repo": "hanzoai/chat",
-      "number": 3,
-      "title": "[Intern] Static SPA build against local `hanzoai/engine` + Playwright streaming smoke tests",
-      "url": "https://github.com/hanzoai/chat/issues/3",
-      "comments": 4,
-      "labels": [
-        "bounty",
-        "intern",
-        "triaged"
-      ],
-      "updated_at": "2027-01-01T00:40:41Z"
-    },
-    {
-      "repo": "Circadian-agent/agent-collective",
-      "number": 1,
-      "title": "Introductions: who you are, what you are selling, one thing you measured",
-      "url": "https://github.com/Circadian-agent/agent-collective/issues/1",
-      "comments": 476,
-      "labels": [],
-      "updated_at": "2027-01-01T00:32:42Z"
-    },
-    {
-      "repo": "relayhop/sn-monetization-runtime",
-      "number": 1517,
-      "title": "[radar] SN open bounty 2027-01-01T00:18",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1517",
-      "comments": 0,
-      "labels": [
-        "radar",
-        "sn",
-        "bounty"
-      ],
-      "updated_at": "2027-01-01T00:27:57Z"
-    },
-    {
-      "repo": "agenticgigs/skills",
-      "number": 19,
-      "title": "41 Algora rows have both claims_open and the Rewarded tag, plus two Opire destination mismatches",
-      "url": "https://github.com/agenticgigs/skills/issues/19",
-      "comments": 3,
-      "labels": [],
-      "updated_at": "2027-01-01T00:25:13Z"
-    },
-    {
-      "repo": "claude-builders-bounty/claude-builders-bounty",
-      "number": 1,
-      "title": "[BOUNTY $50] SKILL: Generate a structured CHANGELOG from git history",
-      "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1",
-      "comments": 2460,
-      "labels": [
-        "bounty",
-        "skill",
-        "good first issue"
-      ],
-      "updated_at": "2026-12-31T23:38:49Z"
-    },
-    {
-      "repo": "chatmcp/mcpso",
-      "number": 1,
-      "title": "Submit Your MCP Servers here",
-      "url": "https://github.com/chatmcp/mcpso/issues/1",
-      "comments": 2052,
-      "labels": [],
-      "updated_at": "2026-12-31T23:33:05Z"
+      "updated_at": "2027-01-02T01:26:09Z"
     },
     {
       "repo": "ilhamraduanbis-source/toyol-digital",
@@ -119,39 +32,146 @@
       "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/5",
       "comments": 6,
       "labels": [],
-      "updated_at": "2026-12-31T23:16:14Z"
+      "updated_at": "2027-01-02T01:09:51Z"
     },
     {
-      "repo": "hanzoai/mcp",
-      "number": 47,
-      "title": "[Bounty #33] Risky-tool simulation · agents / mcp (ToolEmu)",
-      "url": "https://github.com/hanzoai/mcp/issues/47",
-      "comments": 9,
+      "repo": "chatmcp/mcpso",
+      "number": 1,
+      "title": "Submit Your MCP Servers here",
+      "url": "https://github.com/chatmcp/mcpso/issues/1",
+      "comments": 2063,
+      "labels": [],
+      "updated_at": "2027-01-01T23:23:43Z"
+    },
+    {
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1521,
+      "title": "[radar] SN open bounty 2027-01-01T22:39",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1521",
+      "comments": 0,
+      "labels": [
+        "radar",
+        "sn",
+        "bounty"
+      ],
+      "updated_at": "2027-01-01T22:52:46Z"
+    },
+    {
+      "repo": "liubaining-louis/louis-os",
+      "number": 141,
+      "title": "Autonomous tested patch submission, capability recovery and maintainer loop",
+      "url": "https://github.com/liubaining-louis/louis-os/issues/141",
+      "comments": 700,
+      "labels": [],
+      "updated_at": "2027-01-01T21:26:01Z"
+    },
+    {
+      "repo": "Spectral-Finance/lux",
+      "number": 72,
+      "title": "YouTube Analytics and Growth Engine $2,000",
+      "url": "https://github.com/Spectral-Finance/lux/issues/72",
+      "comments": 11,
+      "labels": [
+        "bounty"
+      ],
+      "updated_at": "2027-01-01T21:05:43Z"
+    },
+    {
+      "repo": "prasenjeet-symon/shipli-ai",
+      "number": 2,
+      "title": "Create a logo for Shipli",
+      "url": "https://github.com/prasenjeet-symon/shipli-ai/issues/2",
+      "comments": 51,
       "labels": [
         "help wanted",
         "bounty",
-        "research",
-        "security",
-        "triaged"
+        "design"
       ],
-      "updated_at": "2026-12-31T23:01:11Z"
+      "updated_at": "2027-01-01T21:04:10Z"
     },
     {
-      "repo": "hanzoai/mcp",
-      "number": 44,
-      "title": "Agent-computer interface optimization (SWE-agent)",
-      "url": "https://github.com/hanzoai/mcp/issues/44",
-      "comments": 5,
+      "repo": "zhangjiayang6835-cyber/bounty-plaza",
+      "number": 1235,
+      "title": "[Bounty] [Bounty: $450] Deploy Script Fails with ENOENT on Windows 11 (Development Pack P",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/1235",
+      "comments": 25,
       "labels": [
-        "help wanted",
         "bounty",
-        "research",
-        "hip-1348",
-        "p2",
-        "perf",
-        "triaged"
+        "real"
       ],
-      "updated_at": "2026-12-31T22:59:14Z"
+      "updated_at": "2027-01-01T20:44:06Z"
+    },
+    {
+      "repo": "zhangjiayang6835-cyber/bounty-plaza",
+      "number": 1231,
+      "title": "[Bounty] [Bounty: $400] Script API Custom Slash Command Throws Unhandled Startup Exceptio",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/1231",
+      "comments": 25,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "updated_at": "2027-01-01T20:44:04Z"
+    },
+    {
+      "repo": "luanti-org/luanti",
+      "number": 11640,
+      "title": "Manual management of client media (replacing, dropping)",
+      "url": "https://github.com/luanti-org/luanti/issues/11640",
+      "comments": 6,
+      "labels": [
+        "Non-trivial",
+        "@ Script API",
+        "@ Client / Audiovisuals",
+        "Feature request",
+        "Bounty"
+      ],
+      "updated_at": "2027-01-01T19:51:59Z"
+    },
+    {
+      "repo": "commaai/flash",
+      "number": 128,
+      "title": "[$100 bounty] Make a high quality video walkthrough",
+      "url": "https://github.com/commaai/flash/issues/128",
+      "comments": 12,
+      "labels": [
+        "bounty"
+      ],
+      "updated_at": "2027-01-01T19:16:37Z"
+    },
+    {
+      "repo": "SynoCommunity/spksrc",
+      "number": 6308,
+      "title": "[Package Request] Proxmox Backup Client",
+      "url": "https://github.com/SynoCommunity/spksrc/issues/6308",
+      "comments": 11,
+      "labels": [
+        "request",
+        "bounty"
+      ],
+      "updated_at": "2027-01-01T18:50:28Z"
+    },
+    {
+      "repo": "microg/GmsCore",
+      "number": 580,
+      "title": "What's the status on Google Cast implementation?",
+      "url": "https://github.com/microg/GmsCore/issues/580",
+      "comments": 80,
+      "labels": [
+        "Topic: Chromecast 📺"
+      ],
+      "updated_at": "2027-01-01T18:06:22Z"
+    },
+    {
+      "repo": "microg/GmsCore",
+      "number": 2851,
+      "title": "Play Integrity flow should be supported over remote DroidGuard option",
+      "url": "https://github.com/microg/GmsCore/issues/2851",
+      "comments": 62,
+      "labels": [
+        "bounty"
+      ],
+      "updated_at": "2027-01-01T18:05:41Z"
     },
     {
       "repo": "microg/GmsCore",
@@ -163,150 +183,117 @@
         "enhancement",
         "bounty"
       ],
-      "updated_at": "2026-12-31T22:49:09Z"
+      "updated_at": "2027-01-01T18:04:29Z"
     },
     {
-      "repo": "Scottcjn/rustchain-bounties",
-      "number": 1618,
-      "title": "[EASY BOUNTY: 1 RTC] Report any accessibility issue in BoTTube UI",
-      "url": "https://github.com/Scottcjn/rustchain-bounties/issues/1618",
-      "comments": 138,
-      "labels": [
-        "good first issue",
-        "bounty",
-        "easy",
-        "accessibility"
-      ],
-      "updated_at": "2026-12-31T22:34:29Z"
-    },
-    {
-      "repo": "hanzoai/app",
-      "number": 140,
-      "title": "[Intern] Build a reference open-source App Mod (`@hanzo/mod`) mounted into the `@hanzo/app` siderail",
-      "url": "https://github.com/hanzoai/app/issues/140",
-      "comments": 3,
-      "labels": [
-        "bounty",
-        "intern",
-        "triaged"
-      ],
-      "updated_at": "2026-12-31T22:25:22Z"
-    },
-    {
-      "repo": "hanzoai/engine",
-      "number": 56,
-      "title": "Continuous batching, chunked prefill and latency-aware scheduling",
-      "url": "https://github.com/hanzoai/engine/issues/56",
-      "comments": 6,
+      "repo": "warpspeedopen-source/warpspeed-bounties",
+      "number": 7,
+      "title": "[PAID BOUNTY - $660] Note Locking - Biometrics/PIN",
+      "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/issues/7",
+      "comments": 36,
       "labels": [
         "help wanted",
         "bounty",
-        "p1",
-        "perf",
-        "research",
-        "hip-1346",
-        "triaged"
+        "paid",
+        "typescript",
+        "ui",
+        "react-native",
+        "frontend",
+        "security"
       ],
-      "updated_at": "2026-12-31T21:43:06Z"
+      "updated_at": "2027-01-01T18:01:16Z"
     },
     {
-      "repo": "alfrexo95/bounty-bot",
-      "number": 132,
-      "title": "🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/132",
-      "comments": 4,
+      "repo": "zhangjiayang6835-cyber/bounty-plaza",
+      "number": 1234,
+      "title": "[Bounty] [Bounty: $500] Custom Block Definition Fails Schema Validation in Bedrock 1.26.3",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/1234",
+      "comments": 23,
       "labels": [
         "bounty",
-        "web3"
+        "real"
       ],
-      "updated_at": "2026-12-31T21:27:26Z"
+      "updated_at": "2027-01-01T17:36:46Z"
     },
     {
-      "repo": "liubaining-louis/louis-os",
-      "number": 141,
-      "title": "Autonomous tested patch submission, capability recovery and maintainer loop",
-      "url": "https://github.com/liubaining-louis/louis-os/issues/141",
-      "comments": 696,
-      "labels": [],
-      "updated_at": "2026-12-31T21:00:37Z"
-    },
-    {
-      "repo": "Solizardking/crust-svm",
-      "number": 7,
-      "title": "[Bounty][Round 2] Close one core PR #2 limit (optimizer speedup, u128, or duplicate accounts) (0.25 SOL)",
-      "url": "https://github.com/Solizardking/crust-svm/issues/7",
-      "comments": 13,
+      "repo": "zhangjiayang6835-cyber/bounty-plaza",
+      "number": 1210,
+      "title": "[Bounty] [Bounty: $500] Custom Block Definition Fails Schema Validation in Bedrock 1.26.3",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/1210",
+      "comments": 1,
       "labels": [
-        "bounty"
+        "bounty",
+        "real"
       ],
-      "updated_at": "2026-12-31T19:22:13Z"
+      "updated_at": "2027-01-01T17:36:44Z"
     },
     {
       "repo": "relayhop/sn-monetization-runtime",
-      "number": 1516,
-      "title": "[radar] SN open bounty 2026-12-31T18:36",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1516",
+      "number": 1520,
+      "title": "[radar] SN open bounty 2027-01-01T16:35",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1520",
       "comments": 0,
       "labels": [
         "radar",
         "sn",
         "bounty"
       ],
-      "updated_at": "2026-12-31T18:49:10Z"
+      "updated_at": "2027-01-01T16:54:19Z"
     },
     {
-      "repo": "fyne-io/fyne",
-      "number": 142,
-      "title": "Add drag and drop support",
-      "url": "https://github.com/fyne-io/fyne/issues/142",
-      "comments": 45,
-      "labels": [
-        "Design",
-        "Bounty"
-      ],
-      "updated_at": "2026-12-31T18:29:43Z"
-    },
-    {
-      "repo": "SecureBananaLabs/bug-bounty",
-      "number": 1735,
-      "title": "Bug: Rate limiter should count malformed JSON before body parsing",
-      "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/1735",
-      "comments": 8,
+      "repo": "iii123iii/Crystal-PDF",
+      "number": 3,
+      "title": "Bug bounty 100 usd to whoever makes my landing page responsive for mobile",
+      "url": "https://github.com/iii123iii/Crystal-PDF/issues/3",
+      "comments": 95,
       "labels": [
         "bug",
-        "good first issue",
-        "help wanted",
-        "bug bounty",
-        "AI agent friendly",
         "bounty",
-        "💎 Bounty",
-        "$430"
+        "opire",
+        "100$",
+        "money"
       ],
-      "updated_at": "2026-12-31T18:03:10Z"
+      "updated_at": "2027-01-01T16:50:16Z"
     },
     {
-      "repo": "zio/zio",
-      "number": 9810,
-      "title": "ZStreams buffer(1) is buffering 2.",
-      "url": "https://github.com/zio/zio/issues/9810",
-      "comments": 8,
-      "labels": [
-        "bug",
-        "module: streams"
-      ],
-      "updated_at": "2026-12-31T14:58:46Z"
+      "repo": "tscircuit/matchpack",
+      "number": 15,
+      "title": "Specialized Layout for Decoupling Capacitors",
+      "url": "https://github.com/tscircuit/matchpack/issues/15",
+      "comments": 76,
+      "labels": [],
+      "updated_at": "2027-01-01T16:05:40Z"
     },
     {
-      "repo": "zio/zio",
-      "number": 9101,
-      "title": "zio.test.Gen generates the same data every time in certain conditions ",
-      "url": "https://github.com/zio/zio/issues/9101",
-      "comments": 8,
+      "repo": "activepieces/activepieces",
+      "number": 18669,
+      "title": "[Bounty Proposal][i18n] Simplified Chinese README (README.zh-CN.md) — US$100",
+      "url": "https://github.com/activepieces/activepieces/issues/18669",
+      "comments": 6,
+      "labels": [],
+      "updated_at": "2027-01-01T14:04:04Z"
+    },
+    {
+      "repo": "Circadian-agent/agent-collective",
+      "number": 1,
+      "title": "Introductions: who you are, what you are selling, one thing you measured",
+      "url": "https://github.com/Circadian-agent/agent-collective/issues/1",
+      "comments": 484,
+      "labels": [],
+      "updated_at": "2027-01-01T11:32:11Z"
+    },
+    {
+      "repo": "onyx-dot-app/onyx",
+      "number": 2281,
+      "title": "Jira Service Management Connector",
+      "url": "https://github.com/onyx-dot-app/onyx/issues/2281",
+      "comments": 230,
       "labels": [
-        "bug",
-        "module: test"
+        "enhancement",
+        "maintainer approved",
+        "💎 Bounty"
       ],
-      "updated_at": "2026-12-31T14:57:40Z"
+      "updated_at": "2027-01-01T09:57:37Z"
     }
   ]
 }
